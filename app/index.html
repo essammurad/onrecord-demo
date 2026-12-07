@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fGSfjrIrPKIK49jEpT7Ax25OPgNNvWhsQQGFa9FLGUc=' 'sha256-ipA6yMN5LKQ9rlCKUwTtmEKBzvkWp8gKN4DdAty02Ak=' 'sha256-wrGAuk9rXJEOZgBiDnvp2gtBFewQzeYf3kafMsA6n4k='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TlH2AQdbC6Drm7FXw2jzJuWTJZ3p7M6n/qqomorW+m4=' 'sha256-ipA6yMN5LKQ9rlCKUwTtmEKBzvkWp8gKN4DdAty02Ak=' 'sha256-A8b3rjkgUj9qEGtkeLfttJoJ/YJIqdJg4CfnLZtbKvA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OnRecord by OnScholars</title>
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#1B1F4A"><script>window.ONRECORD_VERSION="1.9.27";window.ONRECORD_DEMO=true;</script>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#1B1F4A"><script>window.ONRECORD_VERSION="1.9.28";window.ONRECORD_DEMO=true;</script>
 <script>
 (function () {
 'use strict';
@@ -1868,6 +1868,7 @@ function gdRefsView(){
 }
 var WHATS_NEW=[
   {date:'2026-12-07',items:[
+    {t:'Check before you print',p:['In Forms and printing, Print centre, the Transfer forms, Destruction certificate and Inspection evidence tiles now start with a short check. It lists what is missing or waiting, such as a transfer without a receiving school, a disposal batch that is not yet approved, or inspection gaps. It never blocks printing. Tapping I have checked this records that in the activity history, without the document text.']},
     {t:'Comment review queue',p:['On the Report cards page, a new Comment review queue shows every comment draft waiting for a teacher. Read the comment beside the mark and skills, edit it, and release it. Safety checks stop empty comments, placeholders, long numbers, email addresses and the name of another student. Draft all from ticks writes first drafts for the whole list but never releases one. The audit log records that a comment was reviewed, never its words.']},
     {t:'Clearer menu and next steps',p:['The left menu now has labelled sections you can open and close, and it opens the ones your role uses most (principal, office, teacher, read only). The section you are in stays open and nothing is hidden. A new Next steps panel on the right (or under the page title on a narrower screen) shows what to do next from the page you are on, for the student you selected, with links to related pages and a count of what needs attention.']},
     {t:'Draft a comment for me',p:['Report card details has a Draft a comment for me panel for each course. Tick strengths and next steps and OnRecord writes a first draft on this computer from your ticks, the final mark and the skills. Shorten, Fix spelling and Undo help you finish it. Nothing is sent anywhere. A draft is marked Draft, not reviewed and stays off the printed card until you tick Reviewed.']}
@@ -2680,7 +2681,7 @@ function osrWorkflows(){
       h('div',{style:'margin-top:8px'},h('button',{type:'button',class:'btn small',onclick:function(){state.osrView='retention';render();}},'Open Retention ('+retDue().length+' due)'))));
 }
 
-var APP_VERSION='1.9.27';
+var APP_VERSION='1.9.28';
 var SA=!!window.ONRECORD_STANDALONE;
 function demoSeed(db){
   return db.doc('config/demo').get().then(function(sn){
@@ -3683,6 +3684,23 @@ function printMenu(){
     h('div',{class:'pc-tiles',role:'group','aria-label':'What to print'},PC_KINDS.map(function(k){
       return h('button',{type:'button',id:'pc-k-'+k[0],class:'pc-tile','aria-pressed':K===k[0]?'true':'false',onclick:function(){state.pc.kind=k[0];render();}},h('b',null,k[1]),h('span',null,k[2]));})));
 }
+state.pcc={ok:{}};
+function pcChecks(K){var o=[];
+  if(K==='forms'){var ids=trOpenIds();if(!ids.length)o.push({ok:true,text:'No transfers are open.'});ids.forEach(function(id){var m=trMissing(state.osr[id]);o.push({ok:!m.length,text:who(id)+': '+(m.length?m.join('; '):'everything is in place for the principal.')});});}
+  else if(K==='cert'){var bs=(state.rt&&state.rt.batches)||[];if(!bs.length)o.push({ok:true,text:'No disposal batches yet.'});
+    bs.forEach(function(b){var n=(b.approvals||[]).length;
+      if(b.state==='Proposed')o.push({ok:false,text:'Batch '+b.id+': proposed, '+n+' approval'+(n===1?'':'s')+' so far. It cannot be destroyed until it is approved.'});
+      else if(b.state==='Approved')o.push({ok:false,text:'Batch '+b.id+': approved. Record the destruction, then the certificate can be printed.'});
+      else if(b.state==='Destroyed')o.push({ok:!!b.cert,text:'Batch '+b.id+': '+(b.cert?'certificate '+b.cert+' is ready to print.':'destroyed, but no certificate number is recorded.')});});}
+  else if(K==='evidence'){var r=readiness();o.push({ok:r.state==='ready',text:'Inspection readiness: '+r.word.toLowerCase()+' ('+r.pct+'%). '+r.ready+' of '+r.total+' controls have evidence.'});
+    (r.gaps||[]).slice(0,8).forEach(function(g){o.push({ok:false,text:'Still open: '+(typeof g==='string'?g:(g&&(g.t||g.text||g.title||g.id))||'a requirement')});});}
+  return o;}
+function pcCheckCard(K){var L=pcChecks(K);if(!L.length)return null;var bad=L.filter(function(x){return !x.ok;}).length,done=state.pcc.ok[K];
+  return h('div',{class:'card noprint',id:'pc-check'},h('h3',null,'Check before you print'),
+    h('div',{class:'note',id:'pcc-sum'},bad?bad+' thing'+(bad===1?'':'s')+' to look at. You can still print; this is a check, not a lock.':'Everything looks in place.'),
+    h('ul',{id:'pcc-list'},L.map(function(x,i){return h('li',{id:'pcc-'+i,class:x.ok?'':'warn'},(x.ok?'✓ ':'! ')+x.text);})),
+    h('div',{class:'toolbar'},h('button',{type:'button',class:'btn alt',id:'pcc-ok',disabled:done?true:null,onclick:function(){logAudit('print','print check','Print check confirmed: '+K+(bad?' ('+bad+' open)':''));state.pcc.ok[K]=true;render();}},done?'Checked':'I have checked this')),
+    done?h('div',{class:'note',id:'pcc-done',role:'status'},'Recorded in the activity history. The document text is never recorded.'):null);}
 function viewPrint(){
   var K=state.pc.kind,body;
   if(K==='rc')body=pcRc();
@@ -3695,7 +3713,7 @@ function viewPrint(){
   else if(K==='evidence')body=pcLaunch('Inspection evidence','The pack is built from live data each time you open it. Open Inspection evidence to copy or print it.','Open Inspection evidence',function(){go({tab:'pack'});});
   else if(K==='blank')body=pcLaunch('Blank Ministry forms','Every form and report card the Ministry publishes is held under Templates. Press View to open the blank form in a new tab, then print it from there.','Open Templates',function(){state.navSel='templates';state.osrView='templates';go({tab:'osr',keepNav:true});});
   else body=pcOst();
-  return h('div',{class:'grid'},h('h2',null,'Print centre'),h('div',{class:'note noprint'},'Every print task is here. Choose what to print, then use the buttons on the page that opens.'),printMenu(),body);
+  return h('div',{class:'grid'},h('h2',null,'Print centre'),h('div',{class:'note noprint'},'Every print task is here. Choose what to print, then use the buttons on the page that opens.'),printMenu(),(K==='forms'||K==='cert'||K==='evidence')?pcCheckCard(K):null,body);
 }
 function ccPrint(b,dis){
   var L=formsDraft();var sel1=state.cc.sel;var c=cal();
