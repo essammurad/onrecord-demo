@@ -10,7 +10,7 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 </IfModule>
 
 <IfModule mod_headers.c>
-Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-73GSK3GumesFDlUBEy8q81233vqn3lUezmeZVytDR18=' 'sha256-ipA6yMN5LKQ9rlCKUwTtmEKBzvkWp8gKN4DdAty02Ak=' 'sha256-8FGKZf9o8TbL+xBMtZwyzk7F41P8jFdm1C902k8QvBY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-fGSfjrIrPKIK49jEpT7Ax25OPgNNvWhsQQGFa9FLGUc=' 'sha256-ipA6yMN5LKQ9rlCKUwTtmEKBzvkWp8gKN4DdAty02Ak=' 'sha256-jYTkMw6JhsFpO3NrT0iThcsDYnFRLldS7EhG7zekoMU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 Header always set X-Content-Type-Options "nosniff"
 Header always set X-Frame-Options "DENY"
 Header always set Referrer-Policy "no-referrer"

@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-73GSK3GumesFDlUBEy8q81233vqn3lUezmeZVytDR18=' 'sha256-ipA6yMN5LKQ9rlCKUwTtmEKBzvkWp8gKN4DdAty02Ak=' 'sha256-8FGKZf9o8TbL+xBMtZwyzk7F41P8jFdm1C902k8QvBY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fGSfjrIrPKIK49jEpT7Ax25OPgNNvWhsQQGFa9FLGUc=' 'sha256-ipA6yMN5LKQ9rlCKUwTtmEKBzvkWp8gKN4DdAty02Ak=' 'sha256-jYTkMw6JhsFpO3NrT0iThcsDYnFRLldS7EhG7zekoMU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OnRecord by OnScholars</title>
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#1B1F4A"><script>window.ONRECORD_VERSION="1.9.26";window.ONRECORD_DEMO=true;</script>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#1B1F4A"><script>window.ONRECORD_VERSION="1.9.27";window.ONRECORD_DEMO=true;</script>
 <script>
 (function () {
 'use strict';
@@ -1909,6 +1909,7 @@ function gdRefsView(){
 /* What's new: dated, plain language, no version numbers (dates are what staff understand) */
 var WHATS_NEW=[
   {date:'2026-12-07',items:[
+    {t:'Comment review queue',p:['On the Report cards page, a new Comment review queue shows every comment draft waiting for a teacher. Read the comment beside the mark and skills, edit it, and release it. Safety checks stop empty comments, placeholders, long numbers, email addresses and the name of another student. Draft all from ticks writes first drafts for the whole list but never releases one. The audit log records that a comment was reviewed, never its words.']},
     {t:'Clearer menu and next steps',p:['The left menu now has labelled sections you can open and close, and it opens the ones your role uses most (principal, office, teacher, read only). The section you are in stays open and nothing is hidden. A new Next steps panel on the right (or under the page title on a narrower screen) shows what to do next from the page you are on, for the student you selected, with links to related pages and a count of what needs attention.']},
     {t:'Draft a comment for me',p:['Report card details has a Draft a comment for me panel for each course. Tick strengths and next steps and OnRecord writes a first draft on this computer from your ticks, the final mark and the skills. Shorten, Fix spelling and Undo help you finish it. Nothing is sent anywhere. A draft is marked Draft, not reviewed and stays off the printed card until you tick Reviewed.']}
   ]},
@@ -2747,7 +2748,7 @@ function osrWorkflows(){
    Precedent: the existing config/school document + viewSchool (one doc, draft-then-save, role gates via roleCan).
    Invariant: settings live in shared docs, edited as a draft and saved once; the UI reads them through one accessor.
    Noise dropped: the old single-page layout and the three-field role grid. */
-var APP_VERSION='1.9.26';
+var APP_VERSION='1.9.27';
 var SA=!!window.ONRECORD_STANDALONE;
 /* Demo edition only (1.9.26): a made-up school so a demo never needs real records. Every name, number and mark is invented. */
 function demoSeed(db){
@@ -3530,6 +3531,43 @@ async function rcOpen(id,o){
   catch(e){R.msg='Could not prepare the report card: '+(e&&e.message||e);}render();}
 state.rc={msg:'',tpl:'',codes:null,semester:'',period:''};state.rcd={};state.rce=null;
 function rcHeld(sid){var d=rcdOf(sid);return rcPick(sid).filter(function(c){var r=d.courses[c.code+'|'+c.date];return r&&r.draft&&r.comment;}).length;}
+/* Comment review queue (1.9.27). Precedent: rcHeld (counts drafts that are held back), rcSaveNext (walk the class list) and rcdPut (the one writer).
+   Invariant: a comment prints only after a teacher releases it, and the queue releases one comment at a time through the same writer, after safety checks. "Draft all" only proposes drafts from ticks already made; it never releases anything.
+   Noise dropped: any network or AI call, bulk release of many comments at once, and putting comment text in the audit log (the log keeps who and what, never the words). */
+state.rq={i:0,msg:'',done:0,key:'',text:null};
+function rcQItems(){var out=[];rcIds().forEach(function(sid){var d=rcdOf(sid);rcPick(sid).forEach(function(c){var k=c.code+'|'+c.date,r=d.courses[k];if(r&&r.draft&&String(r.comment||'').trim())out.push({sid:sid,c:c,k:k,r:r});});});return out;}
+function rcQProblems(sid,text,tid){var p=[],t=String(text||'').trim();
+  if(!t)return ['The comment is empty.'];
+  if(/[\[\]{}<>]|\b(todo|tbd|xxx|lorem)\b/i.test(t))p.push('It still has a placeholder mark such as [ ] or TODO.');
+  if(/\d{6,}|@/.test(t))p.push('It contains a long number or an email address. Comments should not.');
+  var mine=String((state.osrid[sid]||{}).first||'').toLowerCase();
+  Object.keys(state.osrid||{}).forEach(function(o){if(o===sid)return;var f=String((state.osrid[o]||{}).first||'').trim();if(f.length>=3&&f.toLowerCase()!==mine&&new RegExp('\\b'+f.replace(/[^a-z]/gi,'')+'\\b','i').test(t)&&p.indexOf('It names another student ('+f+'). Check it is the right comment.')<0)p.push('It names another student ('+f+'). Check it is the right comment.');});
+  if(rcFit(t,tid).over)p.push('It is too long for the card.');
+  return p;}
+async function rcQDraftAll(){var tid=rcTid(),n=0,ids=rcIds();
+  for(var a=0;a<ids.length;a++){var sid=ids[a],d=rcdOf(sid),put={};
+    rcPick(sid).forEach(function(c){var k=c.code+'|'+c.date,r=d.courses[k];if(!r||String(r.comment||'').trim()||!((r.st&&r.st.length)||(r.ns&&r.ns.length)))return;var t=rcDraftText(sid,c,r);if(!t)return;var x=Object.assign({},r);rcMark(x,rcShorten(t,tid));var rows={};rows[k]=x;put[k]=rcEntryClean({rows:rows}).data.courses[k];n++;});
+    if(Object.keys(put).length)await rcdPut(sid,null,put);}
+  if(n)logAudit('acad','report cards','Comment drafts written: '+n+' (not released)');
+  state.rq.msg=n?n+' draft'+(n===1?'':'s')+' written. They stay drafts until you review them here.':'Nothing to draft. Tick strengths or next steps on the report card details first.';state.rq.i=0;state.rq.text=null;render();}
+async function rcQRelease(it){var Q=state.rq,tid=rcTid(),el=document.getElementById('rq-text'),text=el?el.value:it.r.comment,pr=rcQProblems(it.sid,text,tid);
+  if(pr.length){Q.msg=pr.join(' ');Q.text=text;render();return;}
+  var x=Object.assign({},it.r,{comment:String(text).trim().slice(0,400),draft:false}),put={},rows={};rows[it.k]=x;put[it.k]=rcEntryClean({rows:rows}).data.courses[it.k];
+  try{await rcdPut(it.sid,null,put);logAudit('acad',osrRef(it.sid),'Report card comment reviewed');Q.done++;Q.text=null;Q.msg='Reviewed. It will print on the card.';}
+  catch(e){Q.msg='Not saved: '+errText(e);}render();}
+function rcQueueCard(){var Q=state.rq,items=rcQItems(),dis=!canEditAcad();if(Q.i>=items.length)Q.i=0;var it=items[Q.i];
+  var key=it?it.sid+'|'+it.k:'';if(Q.key!==key){Q.key=key;Q.text=null;}
+  return h('div',{class:'card',id:'rc-queue'},h('h3',null,'Comment review queue'),
+    h('div',{class:'note',id:'rq-count'},items.length?items.length+' comment'+(items.length===1?' is':'s are')+' waiting for review. Reviewed in this session: '+Q.done+'.':'No comments are waiting for review. Reviewed in this session: '+Q.done+'.'),
+    h('div',{class:'toolbar'},h('button',{type:'button',class:'btn alt',id:'rq-draftall',disabled:dis?true:null,onclick:rcQDraftAll},'Draft all from ticks')),
+    it?h('div',{id:'rq-item'},
+      h('div',{class:'note',id:'rq-ev'},h('strong',null,who(it.sid)),' · '+it.c.code+' '+it.c.title+' · Final mark '+(it.c.mark===''?'none':it.c.mark)+(it.r.skills&&it.r.skills.length?' · Skills '+it.r.skills.join(' '):'')),
+      (it.r.st&&it.r.st.length)||(it.r.ns&&it.r.ns.length)?h('div',{class:'note',id:'rq-ticks'},'Ticked: '+(it.r.st||[]).map(function(i){return RC_ST[i];}).concat((it.r.ns||[]).map(function(i){return 'next step: '+RC_NS[i];})).filter(Boolean).join('; ')+'.'):null,
+      h('label',{for:'rq-text'},'Comment (edit if needed)'),
+      h('textarea',{id:'rq-text',rows:4,maxlength:400,disabled:dis?true:null,oninput:function(e){Q.text=e.target.value;}},Q.text!==null?Q.text:it.r.comment),
+      h('div',{class:'toolbar'},h('button',{type:'button',class:'btn',id:'rq-ok',disabled:dis?true:null,onclick:function(){rcQRelease(it);}},'I have read it: release'),
+        h('button',{type:'button',class:'btn alt',id:'rq-skip',disabled:items.length<2?true:null,onclick:function(){Q.i=(Q.i+1)%items.length;Q.text=null;Q.msg='';render();}},'Skip for now'))):null,
+    Q.msg?h('div',{id:'rq-msg',class:'note'+(/^Reviewed|draft/.test(Q.msg)?'':' warn'),role:'status'},Q.msg):null);}
 function rcCard(sid){
   var R=state.rc,ready=RC_TPL.filter(function(t){return t.kind==='hs';}),want=school().behaviour.termModel==='semestered'?'rc-hs-s':'rc-hs-ns',tid=R.tpl||want,a=acadOf(sid),st=tplStatus(tid);
   return h('div',{class:'card',id:'rc-card'},h('h3',null,'Report cards'),
@@ -3554,6 +3592,7 @@ function rcEntryClean(e){var out={hr:String(e.hr||'').trim().slice(0,14),courses
     if(ms&&tt&&+ms>+tt)bad.push(k+': classes missed is more than total classes');
     var sk=(r.skills||[]).slice(0,6).map(function(x){return /^[EGSN]$/.test(x||'')?x:'';});
     if(med)c.median=med;if(ms)c.missed=ms;if(tt)c.total=tt;if(lt)c.late=lt;if(sk.some(Boolean))c.skills=sk;
+    var st2=(r.st||[]).filter(function(i){return i>=0&&i<RC_ST.length;}),ns2=(r.ns||[]).filter(function(i){return i>=0&&i<RC_NS.length;});if(st2.length)c.st=st2;if(ns2.length)c.ns=ns2;
     if(r.teacher&&String(r.teacher).trim())c.teacher=String(r.teacher).trim().slice(0,60);
     if(r.comment&&String(r.comment).trim()){c.comment=String(r.comment).trim().slice(0,400);if(r.draft)c.draft=1;}
     if(Object.keys(c).length)out.courses[k]=c;});
@@ -3748,7 +3787,7 @@ function pcRc(){
   if(!ids.length)return h('div',{class:'card'},'No students on the register yet. Add a student in Students, Student list, then enter courses.');
   var sid=state.printSel&&state.osr[state.printSel]?state.printSel:ids[0];
   var pick=h('label',{for:'pc-stu'},'Student',pcFind(),h('select',{id:'pc-stu',onchange:function(e){state.printSel=e.target.value;render();}},ids.map(function(i){var o=h('option',{value:i},who(i)+' · '+osrRef(i)+' · '+acadOf(i).courses.length+' courses');if(i===sid)o.selected=true;return o;})));
-  return h('div',{class:'grid'},h('div',{class:'card noprint'},h('div',{class:'f'},pick)),rcCard(sid),rcEntryCard(sid),rcGridCard());
+  return h('div',{class:'grid'},h('div',{class:'card noprint'},h('div',{class:'f'},pick)),rcCard(sid),rcQueueCard(),rcEntryCard(sid),rcGridCard());
 }
 function printMenu(){
   var K=state.pc.kind;
