@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TlH2AQdbC6Drm7FXw2jzJuWTJZ3p7M6n/qqomorW+m4=' 'sha256-ipA6yMN5LKQ9rlCKUwTtmEKBzvkWp8gKN4DdAty02Ak=' 'sha256-A8b3rjkgUj9qEGtkeLfttJoJ/YJIqdJg4CfnLZtbKvA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MBqRJwwBGolfszodzOuNXeJImCTJdGMMtmMbfgFS3xM=' 'sha256-ipA6yMN5LKQ9rlCKUwTtmEKBzvkWp8gKN4DdAty02Ak=' 'sha256-VtcfFOXRQOWpYEuTbioGABsbbgvzl2JmIySA7fUiyX0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OnRecord by OnScholars</title>
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#1B1F4A"><script>window.ONRECORD_VERSION="1.9.28";window.ONRECORD_DEMO=true;</script>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#1B1F4A"><script>window.ONRECORD_VERSION="1.9.29";window.ONRECORD_DEMO=true;</script>
 <script>
 (function () {
 'use strict';
@@ -1868,6 +1868,7 @@ function gdRefsView(){
 }
 var WHATS_NEW=[
   {date:'2026-12-07',items:[
+    {t:'Transfer forms: Appendix G and Appendix I',p:['On the Transfer page, a transfer out to an Ontario school now has Print the Appendix G notice, and a transfer in has Print the Appendix I request. Each fills the Ministry\u2019s own page with the student, grade, school and address. The principal signs and dates it by hand. Anything not on file prints blank. Appendix H is a form other schools send to us, so it stays a reference copy.']},
     {t:'Check before you print',p:['In Forms and printing, Print centre, the Transfer forms, Destruction certificate and Inspection evidence tiles now start with a short check. It lists what is missing or waiting, such as a transfer without a receiving school, a disposal batch that is not yet approved, or inspection gaps. It never blocks printing. Tapping I have checked this records that in the activity history, without the document text.']},
     {t:'Comment review queue',p:['On the Report cards page, a new Comment review queue shows every comment draft waiting for a teacher. Read the comment beside the mark and skills, edit it, and release it. Safety checks stop empty comments, placeholders, long numbers, email addresses and the name of another student. Draft all from ticks writes first drafts for the whole list but never releases one. The audit log records that a comment was reviewed, never its words.']},
     {t:'Clearer menu and next steps',p:['The left menu now has labelled sections you can open and close, and it opens the ones your role uses most (principal, office, teacher, read only). The section you are in stays open and nothing is hidden. A new Next steps panel on the right (or under the page title on a narrower screen) shows what to do next from the page you are on, for the student you selected, with links to related pages and a count of what needs attention.']},
@@ -2591,7 +2592,8 @@ function osrTransferIn(){
       h('div',{class:'note'},'As a private school we request the OSR on Appendix I, accepting responsibility for it and agreeing to follow the guideline, with the signed consent attached.'),
       h('div',{class:'row'},cinp('tri-school','Previous school',t.school,'text',function(v){triSave(id,{school:v.trim()},'Previous school: '+v.trim());},locked),
         cinp('tri-sent','Date the request was sent',t.sentDate,'date',function(v){triSave(id,{sentDate:v},'Transfer-in request sent: '+v);},locked)),
-      TRI_EV.map(function(e){var x=(t.ev||{})[e[0]]||{};return h('div',{style:'margin-top:6px'},h('label',{class:'chk',for:'tri-ev-'+e[0]},h('input',{type:'checkbox',id:'tri-ev-'+e[0],checked:x.on?true:null,disabled:locked,onchange:function(ev){triEvSet(id,e[0],ev.target.checked,e[1]);}}),e[1],x.on?h('span',{class:'meta'},' · '+x.date):null));})),
+      TRI_EV.map(function(e){var x=(t.ev||{})[e[0]]||{};return h('div',{style:'margin-top:6px'},h('label',{class:'chk',for:'tri-ev-'+e[0]},h('input',{type:'checkbox',id:'tri-ev-'+e[0],checked:x.on?true:null,disabled:locked,onchange:function(ev){triEvSet(id,e[0],ev.target.checked,e[1]);}}),e[1],x.on?h('span',{class:'meta'},' · '+x.date):null));}),
+      trFormBtn('i',id,'Print the Appendix I request')),
     h('div',{class:'card',id:'tri-s2'},h('h3',null,'2  When the OSR arrives'),
       t.arrived?h('div',{id:'tri-arrived',class:'note good'},'Received '+t.arrived.date+'. Parts that arrived: '+(t.arrived.comps.length?t.arrived.comps.join(', '):'none ticked')+'. Check each item against the folder and file it.'):
       h('div',null,h('div',{class:'note'},'OnRecord reminds you every 10 working days until it arrives.'),
@@ -2631,7 +2633,8 @@ function osrTransferOut(){
   var pk=h('ul',{id:'tr-pack'},OSR_COMPS.map(function(c){var x=comp(r,c[0]);var tag=isNA(x)?'not needed':x.paper==='Awaiting original'?'not in the folder':(d&&!d.orig&&t.dest?'copy goes, original stays':'original goes');
     return h('li',null,c[1].split(' (')[0]+': '+x.paper+' · '+tag);}));
   var s2=h('div',{class:'card',id:'tr-s2'},h('h3',null,'2  Check the folder'),evRows,h('h4',{style:'margin:12px 0 4px'},'Package list'),pk,
-    !paperOK(r,'ost')&&!t.mailed?h('div',{class:'note bad'},'The Ontario Student Transcript must be verified on paper before this transfer can be approved.'):null);
+    !paperOK(r,'ost')&&!t.mailed?h('div',{class:'note bad'},'The Ontario Student Transcript must be verified on paper before this transfer can be approved.'):null,
+    (t.dest==='ontario'||t.dest==='private')?trFormBtn('g',id,'Print the Appendix G notice'):null);
   var ap=t.approval;
   var s3=h('div',{class:'card',id:'tr-s3'},h('h3',null,'3  Principal approves'),
     ap?h('div',{id:'tr-approved',class:'note good'},'Approved '+fmtTime(ap.at)+(ap.role?' by '+ap.role:'')+'.'):
@@ -2681,7 +2684,7 @@ function osrWorkflows(){
       h('div',{style:'margin-top:8px'},h('button',{type:'button',class:'btn small',onclick:function(){state.osrView='retention';render();}},'Open Retention ('+retDue().length+' due)'))));
 }
 
-var APP_VERSION='1.9.28';
+var APP_VERSION='1.9.29';
 var SA=!!window.ONRECORD_STANDALONE;
 function demoSeed(db){
   return db.doc('config/demo').get().then(function(sn){
@@ -3421,6 +3424,25 @@ function rcHsLayers(t,d){
       rcTxt(L,H,721.5,yt+10,r.missed,8,{max:11});rcTxt(L,H,741.5,yt+rh-4,r.total,8,{al:'r',max:13});rcTxt(L,H,756.5,yc,r.late,9,{al:'c',max:20});});}});
   P.forEach(function(p){if(p.L.length)out[p.ph]='q 0 g 0 G\n'+p.L.join('\n')+'\nQ';});return out;}
 async function rcBuild(id,d){var t=rcTpl(id);if(!t)throw new Error('Unknown template.');var buf=await rcLoad(t);return rcAppend(buf,t.kind==='hs'?rcHsLayers(t,d):{});}
+var TR_FORMS={g:{id:'tr-app-g',file:'forms/tr-app-g.pdf',ph:26,w:612,h:792,name:'Appendix G, Notification of Student Transfer'},i:{id:'tr-app-i',file:'forms/tr-app-i.pdf',ph:35,w:612,h:792,name:'Appendix I, Request for an OSR by a Private School'}};
+function trFormData(kind,sid){var x=state.osrid[sid]||{},r=state.osr[sid]||{},sc=school(),np=nameParts(x),t=r.transfer||{};
+  var first=x.first||np.first.split(' ')[0]||'',second=x.first?(x.second||''):np.first.split(' ').slice(1).join(' ');
+  return {surname:x.last||np.last||'',first:first,second:second,grade:String(r.grade||''),school:sc.name||'',address:[sc.address,sc.city,sc.province,sc.postal].filter(Boolean).join(', '),operator:sc.name||'',lastDay:kind==='g'?(t.date||''):''};}
+function trFormLayer(kind,d){var L=[],H=792;
+  rcTxt(L,H,173,264,d.surname,10,{max:92});rcTxt(L,H,274,264,d.first,10,{max:92});rcTxt(L,H,377,264,d.second,10,{max:92});
+  if(kind==='g'){rcTxt(L,H,290,314,d.grade,10,{al:'c',max:32});rcTxt(L,H,174,351,d.school,10,{max:300});rcTxt(L,H,174,398,d.address,9.5,{max:300});rcTxt(L,H,314,448,d.lastDay,10,{max:124});}
+  else{rcTxt(L,H,306,312,d.grade,10,{al:'c',max:36});rcTxt(L,H,174,350,d.school,10,{max:300});rcTxt(L,H,174,397,d.address,9.5,{max:300});rcTxt(L,H,173.8,462.8,'X',8,{b:1});rcTxt(L,H,174,527,d.operator,10,{max:300});}
+  var o={};o[TR_FORMS[kind].ph]='q 0 g 0 G\n'+L.join('\n')+'\nQ';return o;}
+async function trFormOpen(kind,sid){var F=TR_FORMS[kind],msg=document.getElementById('trf-msg');
+  if(!roleCan('print')||!canPrint()){toast('Your role cannot print forms.');return;}
+  try{var d=trFormData(kind,sid),buf=await rcLoad(F),bytes=rcAppend(buf,trFormLayer(kind,d)),u=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'})),w=window.open(u,'_blank','noopener');
+    logAudit('print','transfer form',F.name+' prepared for '+osrRef(sid));
+    state.trfMsg=w?'Opened in a new tab. Print it, then the principal signs and dates it by hand.':'The browser blocked the new tab. Allow pop-ups for OnRecord and try again.';setTimeout(function(){try{URL.revokeObjectURL(u);}catch(e){}},300000);}
+  catch(e){state.trfMsg='Could not prepare the form: '+(e&&e.message||e);}render();}
+function trFormBtn(kind,sid,label){var miss=[];var d=trFormData(kind,sid);if(!d.surname||!d.first)miss.push('the student’s name');if(!d.school)miss.push('the school name (School settings)');if(!d.address)miss.push('the school address (School settings)');if(!d.grade)miss.push('the student’s grade');
+  return h('div',{id:'trf-'+kind},h('div',{class:'toolbar'},h('button',{type:'button',class:'btn alt',id:'trf-go-'+kind,onclick:function(){trFormOpen(kind,sid);}},label)),
+    miss.length?h('div',{class:'note warn',id:'trf-miss-'+kind},'Not on file yet: '+miss.join(', ')+'. The form will print with those parts blank to write in by hand.'):null,
+    state.trfMsg?h('div',{id:'trf-msg',class:'note',role:'status'},state.trfMsg):null);}
 function rcHsData(sid,o){
   o=o||{};var x=state.osrid[sid]||{},sc=school(),np=nameParts(x),a=acadOf(sid),pick=o.codes?a.courses.filter(function(c){return o.codes.indexOf(c.code+'|'+c.date)>=0;}):a.courses.slice(-9);
   var t=rcTpl(o.tpl||'rc-hs-ns'),fin=t.rows-1;var rd=rcdOf(sid);
@@ -3629,7 +3651,7 @@ function rcGridCard(){
     h('div',{class:'table-wrap'},h('table',{class:'fm-grid'},h('thead',null,h('tr',null,['Student'].concat(heads).map(function(x){return h('th',null,x);}))),h('tbody',null,rows))),
     h('div',{class:'toolbar',style:'margin-top:10px'},h('button',{type:'button',class:'btn',id:'rg-save',disabled:dis,onclick:rgSave},'Save for the whole class')),
     G.msg?h('div',{id:'rg-msg',class:'note',role:'status'},G.msg):null);}
-window.OnRecordCards={build:rcBuild,data:rcHsData,tpls:function(){return RC_TPL.slice();},append:rcAppend,save:rcEntrySave,clean:rcEntryClean,form:function(){return state.rce;},put:rcdPut,rcd:rcdOf,grid:{paste:function(t,r,c){var k=rgKeys().filter(function(x){return x.k===state.rg.key;})[0];var ids=k.ids.slice().sort(function(a,b){return String(who(a)).localeCompare(String(who(b)));});return rgPaste(t,r,c,ids);},state:function(){return state.rg;}}};
+window.OnRecordCards={tr:{data:trFormData,bytes:function(k,d){return rcLoad(TR_FORMS[k]).then(function(b){return rcAppend(b,trFormLayer(k,d));});}},build:rcBuild,data:rcHsData,tpls:function(){return RC_TPL.slice();},append:rcAppend,save:rcEntrySave,clean:rcEntryClean,form:function(){return state.rce;},put:rcdPut,rcd:rcdOf,grid:{paste:function(t,r,c){var k=rgKeys().filter(function(x){return x.k===state.rg.key;})[0];var ids=k.ids.slice().sort(function(a,b){return String(who(a)).localeCompare(String(who(b)));});return rgPaste(t,r,c,ids);},state:function(){return state.rg;}}};
 state.pr={copy:'Official copy',mode:'overlay'};state.printSel=null;
 function pcOst(){
   var ids=Object.keys(state.osr||{}).filter(function(i){return acadOf(i).courses.length||true;}).sort(function(a,b){return String(who(a)).localeCompare(String(who(b)));});
