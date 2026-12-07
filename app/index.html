@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fGSfjrIrPKIK49jEpT7Ax25OPgNNvWhsQQGFa9FLGUc=' 'sha256-ipA6yMN5LKQ9rlCKUwTtmEKBzvkWp8gKN4DdAty02Ak=' 'sha256-jYTkMw6JhsFpO3NrT0iThcsDYnFRLldS7EhG7zekoMU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fGSfjrIrPKIK49jEpT7Ax25OPgNNvWhsQQGFa9FLGUc=' 'sha256-ipA6yMN5LKQ9rlCKUwTtmEKBzvkWp8gKN4DdAty02Ak=' 'sha256-wrGAuk9rXJEOZgBiDnvp2gtBFewQzeYf3kafMsA6n4k='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OnRecord by OnScholars</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#1B1F4A"><script>window.ONRECORD_VERSION="1.9.27";window.ONRECORD_DEMO=true;</script>
@@ -327,7 +327,6 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 <link id="fav" rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAH0UlEQVR42u1bW2gUVxj+ZnY2qzFpSaKpqa3RaOINjZraktjWQpEEbC2FCPHJC0UUq6JoKELaB8GKSrGIUFBa+tCCFEGxVTClidqIUqs1rSGJ1ktFaNSI16jZ3fn68M/pzG4mycad3awxBw7nzJzr//3Xc2YXGEzPd9J6aiTwD4AsqfbcN4UJzOyp3ehlfCaAjIEsAXov7aYtDM8nAAM+DQIwCMAgAP25uv4cA6BpgGlK+VwCQAKFhVL2IwjJB8Dnk3LWLODcOeCDDwQE9T6VEoF2yvZMq4wvaxqp66RhkL/9RpomeekSmZkp7zWNnqzjyKkFgGFIuWQJI9Knn0a2DzgAfD7hrqaRgQB58aJwv6aGvH+fvH2bzM62pcTnG4ASoMT7ww+F69u3y/OaNfK8erUN1oCTgFmzyIwMqdfVkbdukenppN8vut/cTLa2SrvfL/09Uof+A0DXpZw8WThcVkYOHSr16mppCwSkXLBA3o8ZQ44aJfW5cz2RiP5zgyrKKy6W8soV4O23gVAI2LNHfH8wKOX+/cCdO8C8eUBbm/QvKbEDpmc6Dhg9Wsq2NmD2bODYMeD2bQHINMX/B4PAgQNAaakAZJr2uGcuENK0SK6NHCllOCyR36FDkX1oSemPPwL5+VJ/9AjIy+t+Tg+T4TnxiiClArm5UmZlAbt3A5cuSZ9w2Lpzsi6d6uuFcL9f5hkxIjJsjp4/5SJB5eb8fnL4cPv94cNi1KZNi81w5eVJjNDYaL/LzhYDmrJGUIlnTg5w4gTQ3Axs2BApAZMnA4YhHHaVRUNyUZHMl5MjUrRkicx35oyoiKYl7xgdswQol5efHxnijhtHtrVJfd++nsNd9f7LL6X/kyfkxInkzZv2fDNm9Nk1Jk8FFAhVVeSpU+T69eTChbLxYFDyG2+4E6DGjh1L3rtHhkIybu1acvFimW/Fisi+KRkIOTdXVka2t5OdncJN0yRbWkSf1bnAeUIcMoRsaLC539lJPnxIzp/vPn/KAeAU7XXrbC5Gp5qayP6qXLSI3aZNm+yosY8hcnIAUCI9ejR56JC98evXhatHj0qs39pKvvde5BjF1dJS8q+/yL//Jo8fl3z1qj3XyZPklCmRp8uUkoDKShFZkty7l6yoIF94wW73+yX3pkJpafZzejo5Zw65Z48NxLJlKSQBasNbt8rmfv+9q79XOu6mx04uOuu63lXfx48na2tlnW++IYcNi+kWKXEAqA0WFIjB2rxZnrdtI3fsEDF16qvT8DnHRwPi7GMY0v7JJ+S330p91SqxL2VlMbnExKuAz2dHfnV1oue5ubHd8SmAuuunpCczk/z1V7KpSdQiK6t3dUoKAGqDPp/46hs3ZLM9EaU4Vl4uYC1a1DMnne7yzz/JK1fIF1+M2S0mDgBNszm4f7/optNK92TodF24SQpovemzIjQvj+zoEI/g98fkDRIHgCKyuloIWb++q1irC05FgBLbefNkzKNHUi5fLu+VB1DgOkFR81ZVyZidO5NiA9pcAVCLTp0qBunCBTmtBQI2Z7rT95wcuRUOBsnHj8WA3rwp5wYnSNHrGYbMr+t2xPjuu72BYMYLwAVXABRHf/lFNrJ0qfsGRo2SttJSO1A6edI92mtutlVoyhSJ/ceMcZ937lwJrZuaBJRo72Hn+/H+SOo4gDetn8ro/3/aCoeBykrghx/kCuvMGaC1FejoADIygFdeAQoKgMxMuQKrrgYmTQK++kqOx+Ew0NAgeeZM4J13gEBAxq9cCdTVAZs3AxUVwJMnwOXLwLVrwN270m/sWKCsTI7Pa9cCO3ZIPRRybB0agMsaUBCPBHxtIRnqwv0jR9w52d5OHjtGbtxIFhbKEfbgQWnr6CB37SKLi0Uaamrk1njCBHLLFhlLiojPni0xxpo1EgCpY3V0amx0M6Bhq6yNVwU+7gKA8+amuJh87TUhsqiIHDEi0uApcX/wQA40+fn2+J9+krazZ+13L70kRlURe/68xBTKMGZnS0Q4fbq97quvuom+2u/WeAGY6Up8LMfil18mv/+e/OijyDNBWpq019cLkS0tApYzahwyRKz9d9+JhPTh8BNls96PFwA/gaYoseoaBClX170xst2akpCSErklUh9A1PiejrtqTbWu25nBJv4GgWwvrsW+sCYM9vlboGFI7utnbxU/PM1Y2adJYK9X94IlrhIQb3Zy0dtP4iFPxN8iXrfKBgvVkNff7z3OYWufFwmkMYbfN+sxtn/+jPxYWvn/7RrQCcDnpRQc7dYlphb3mwkECOj0gmm0UCQw3SI+5NlPZrzNykhXOPftlVwpED6zFulMUeJ3e068NaFGwGeJ1c9P5RYTl5VKNhJIt/apJcK66BYQwwm0pggIIUfQM85psxJlYpVBHEfgaj+DoNa9Q+D1hIh+L/ZgPIGWfgJB2aB/k0q8Cwi5BGodMXgoCa5ORaSnCYy39mH0R8Thc9iGTY6NhTwPm2U+J7i7CKQnnfPdGUarXkqgPupUFowDDNMFzNMEyqNtUirEnz5HvdI6O7hZ7JAjYjMdhJoOLrup0VkCS5WoJ8zVeSUN1vNbBHY6XGZf82XrSq7cyWmvRV5LkDSYmnUnT2AogJkASgGUACgCMBLyh0zdOsA8BNAG4CKAPwCcAHBaA+455jUAhDUM3P8wDqbB1A/pP6sm67wWKsLpAAAAAElFTkSuQmCC">
 <meta name="robots" content="noindex,nofollow">
 <style>
-/* Layout idea: a console. Sticky header with role switcher, tab strip, summary-first panels, a right-hand drawer for control detail. */
 :root{
   --bg:#f6f3ee; --surface:#fffdf9; --surface-2:#efebe3; --ink:#1B1F4A; --muted:#5b5f7c; --line:#ddd6c9;
   --accent:#1B1F4A; --accent-ink:#ffffff; --good:#1b6b45; --warn:#8f4f00; --crit:#B0001F; --stamp:#E4002B;
@@ -354,7 +353,6 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
   --lc-L:#a58ee0; --lc-C:#6fb2ee; --lc-O:#55c7c7; --lc-R:#f0a066; --lc-S:#e77fb4; --lc-T:#9aa7b2;
   color-scheme:dark;
 }
-/* Fonts ship inside OnRecord (SIL Open Font License, see fonts/OFL-*.txt): nothing is loaded from the internet. */
 @font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/source-sans-3-latin-400-normal.woff2') format('woff2')}
 @font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/source-sans-3-latin-600-normal.woff2') format('woff2')}
 @font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/source-sans-3-latin-700-normal.woff2') format('woff2')}
@@ -487,7 +485,6 @@ header.top{position:sticky;top:0;z-index:30}
 .pc-tile:hover{border-color:var(--accent)}
 .pc-tile[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .pc-tile[aria-pressed="true"] span{color:var(--accent-ink);opacity:.85}
-/* Left menu (1.9.18) */
 .shell{display:grid;grid-template-columns:248px minmax(0,1fr);gap:8px;max-width:1440px;margin:0 auto;padding:0 12px;align-items:start}
 .shell .wrap{max-width:1120px;margin:0;width:100%;box-sizing:border-box}
 nav.side{position:sticky;top:96px;max-height:calc(100vh - 110px);overflow:auto;padding:10px 4px 20px;display:flex;flex-direction:column;gap:6px}
@@ -517,7 +514,6 @@ nav.side{position:sticky;top:96px;max-height:calc(100vh - 110px);overflow:auto;p
 }
 @media print{nav.side,.botbar{display:none!important}.shell{display:block}}
 
-/* Menu v2 (1.9.25) */
 .nav-who{padding:4px 12px 6px}
 .nav-role{font-weight:700}
 .nav-find{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;margin:2px 0 4px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--muted);font:inherit;cursor:pointer;text-align:left}
@@ -549,9 +545,7 @@ aside.rel{position:sticky;top:96px;max-height:calc(100vh - 110px);overflow:auto;
  .rel-narrow{display:none}
 }
 @media print{aside.rel,.rel-narrow{display:none!important}}
-/* 1.9.26: on touch screens (iPhone, iPad) every tap target is at least 44px, the size Apple recommends */
 @media (pointer:coarse){button,.btn,select,.nav-head,.nav-all,#nav-all,summary,input[type=checkbox]+label{min-height:44px}.btn.small,.btn.alt.small{min-height:44px;min-width:44px}.nav a,.nav button,.nav-item{min-height:44px}input[type=checkbox],input[type=radio]{width:22px;height:22px}#nav-all{min-height:44px}.skip{min-height:44px}#role-sel{min-height:44px}[id^=rel-n-]{min-height:44px}}
-/* Five areas: one row of areas, then the pages of the current area */
 nav.areas{display:flex;flex-wrap:wrap;gap:4px;padding:8px 2px 0}
 nav.areas button{background:transparent;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;color:var(--ink);font:inherit;font-weight:500}
 nav.areas button:hover{background:var(--surface-2)}
@@ -568,7 +562,6 @@ nav.areas button .badge{display:inline-block;margin-left:6px;min-width:18px;padd
 .search-box .sr-k{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 .search-box .sr-t{font-weight:600;overflow:hidden;text-overflow:ellipsis}
 .search-box .sr-help{margin-top:8px}
-/* Today */
 .today-head{padding:4px 2px 0}
 .fm-grid .fm-mark{width:5.5em;font-size:17px;text-align:right;font-variant-numeric:tabular-nums}
 .fm-grid tr.fm-gap{background:color-mix(in srgb,var(--warn-bg) 45%,transparent)}
@@ -597,7 +590,6 @@ small.note.from.good{color:var(--good)}small.note.from.bad{color:var(--crit)}
 .t-start{width:100%;min-height:44px;justify-content:center}
 .t-due{display:flex;gap:12px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 0;color:var(--ink);font:inherit;cursor:pointer}
 .t-due .when{flex:0 0 64px;color:var(--muted);font-size:14px}
-/* School dashboard: the school's band and the readiness stamp */
 .sd-band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 36px;padding:28px 32px;border-radius:14px;color:var(--accent-ink);
   background:linear-gradient(120deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#000));box-shadow:0 14px 36px rgba(40,30,20,.14)}
 .sd-id{display:flex;align-items:center;gap:20px;flex:1 1 420px;min-width:0}
@@ -663,7 +655,6 @@ nav.tabs button .badge{display:inline-block;margin-left:6px;min-width:18px;paddi
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
-/* control centre */
 input.vh{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0)}
 input.vh:focus-visible+*,label:focus-within.btn{outline:3px solid var(--accent)}
 .subtabs{display:flex;flex-wrap:wrap;gap:6px}
@@ -706,7 +697,6 @@ input.vh:focus-visible+*,label:focus-within.btn{outline:3px solid var(--accent)}
   .foot,.subtabs,.savebar{display:none!important}
 }
 
-/* glass theme (iOS-style frosted surfaces) */
 html[data-style="glass"]{--glass:rgba(255,255,255,.56);--glass-strong:rgba(255,255,255,.78);--glass-line:rgba(255,255,255,.75);--glass-shadow:0 8px 30px rgba(27,31,74,.10)}
 html[data-style="glass"][data-tone="dark"]{--glass:rgba(34,38,84,.46);--glass-strong:rgba(30,34,76,.72);--glass-line:rgba(255,255,255,.16);--glass-shadow:0 8px 30px rgba(0,0,0,.35)}
 html[data-style="glass"] body{background:radial-gradient(1100px 650px at 8% -8%,var(--g1),transparent 62%),radial-gradient(900px 600px at 102% 2%,var(--g2),transparent 58%),radial-gradient(900px 700px at 50% 115%,var(--g1),transparent 60%),var(--bg);background-attachment:fixed}
@@ -732,7 +722,6 @@ fieldset.theme-pick legend{font-weight:600;margin-bottom:6px}
 .theme-sw-glass{background:radial-gradient(30px 22px at 20% 10%,color-mix(in srgb,var(--pv) 35%,transparent),transparent),linear-gradient(135deg,#fff,#eef0fb)}
 .theme-sw-classic{background:linear-gradient(var(--pv) 0 6px,#fff 6px)}
 .theme-sw-school{background:linear-gradient(var(--pv) 0 5px,#F6F1E7 5px);box-shadow:inset 0 0 0 4px #F6F1E7,inset 0 0 0 5px #D9CFBF}
-/* Theme style 3, Classic school: warm paper, ruled panels, a band in the school's colour */
 html[data-style="school"]{--bg:#F6F1E7;--surface:#FFFDF8;--surface-2:#F1EADD;--line:#D9CFBF;--muted:#6B625A}
 html[data-style="school"][data-tone="dark"]{--bg:#17161C;--surface:#211F27;--surface-2:#2A2832;--line:#3E3A47;--muted:#B4ABA0}
 html[data-style="school"] header.top{background:var(--surface);border-top:6px solid var(--accent);border-bottom:3px double var(--line)}
@@ -753,7 +742,6 @@ html[data-style="school"][data-tone="dark"] :is(input,select,textarea){backgroun
 .g-task{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}.g-task summary{cursor:pointer;font-weight:600}
 .g-tpls{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 @media print{.g-doc{max-width:none;border:0!important;box-shadow:none!important}.g-task{border:0;padding:0}.g-task:not([open])>*:not(summary){display:block}}
-/* Fields must be easy to see (all styles, light and dark): a real fill, a firm border, a clear focus ring */
 :root{--field-bg:#fff;--field-line:#7a7468;--field-line-hover:#3f3b34}
 :root[data-theme="dark"]{--field-bg:#0e1124;--field-line:#8d92c8;--field-line-hover:#c9ccf5}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--field-bg:#0e1124;--field-line:#8d92c8;--field-line-hover:#c9ccf5}}
@@ -775,7 +763,6 @@ label:has(>input:not([type=checkbox]):not([type=radio]):not(.vh)),label:has(>sel
 (function(){
 'use strict';
 
-/* ---------- Static knowledge: controls, tasks, sources ---------- */
 var LAYERS={
   L:{name:'Legal & registration'},C:{name:'Curriculum & assessment'},O:{name:'Online delivery'},
   R:{name:'Records & privacy'},S:{name:'Staffing'},T:{name:'Technology'}
@@ -865,10 +852,8 @@ var CYCLES=[
 var STATUSES=['Not started','In progress','Ready'];
 var ROLES=['Principal','Teacher','Course developer','Registrar','IT / Data lead'];
 var TABS=[['today','Today'],['dashboard','School dashboard'],['controls','Controls'],['osr','OSR register'],['print','Print centre'],['files','Record folders'],['students','Online engagement'],['pack','Evidence pack'],['activity','Activity log'],['guide','Guide and policies'],['school','School settings'],['setup','Online school']];
-/* Five areas over the pages above. A page keeps its id (and its address, #osr), so links, Back and tests keep working. */
 var AREAS=[['today','Today',['today']],['records','Students and records',['osr','students','print','files']],['compliance','Compliance',['dashboard','controls','pack','activity']],['guide','Guide and policies',['guide']],['settings','School settings',['school','setup']]];
 function areaOf(t){for(var i=0;i<AREAS.length;i++)if(AREAS[i][2].indexOf(t)>=0)return AREAS[i];return AREAS[0];}
-/* Navigation model (1.9.18). Precedent: AREAS/TABS (state.tab + state.osrView + state.cc.sec decide the page). Invariant: the sidebar only chooses those same three values, so every page and every hook keeps working. Noise dropped: the two toolbars and the Online/in-person split. */
 var NAV=[
  {k:'today',label:'Today',items:[{k:'today',label:'Today',tab:'today',was:'home tasks'}]},
  {k:'students',label:'Students',items:[
@@ -920,7 +905,6 @@ function navBadge(k){try{if(k==='controls'){if(NAV_CRIT===null)NAV_CRIT=computeA
 
 var DEFAULT_CFG={replyHours:48,noLoginDays:5,posting:'',loginExpect:'',collab:'',teacherRole:'',intake:'',welcome:'',offline:''};
 
-/* ---------- State ---------- */
 var state={db:null,user:null,uid:null,canWrite:null,canEdit:false,controls:{},evidence:[],evBy:{},signoffs:{},students:{},audit:[],cfg:null,
   tab:'today',role:loadRole(),f:{layer:'',status:'',mine:false,q:''},open:null,names:{},loading:true,netNote:false,err:'',draft:{},importPrev:null,toast:''};
 var unsubs=[];var renderQueued=false;var namesAsked={};
@@ -928,7 +912,6 @@ var unsubs=[];var renderQueued=false;var namesAsked={};
 function loadRole(){try{var r=localStorage.getItem('occ-role');if(r)return r;}catch(e){}return 'Principal';}
 function saveRole(r){try{localStorage.setItem('occ-role',r);}catch(e){}}
 
-/* ---------- Helpers ---------- */
 function h(tag,attrs){
   var el=document.createElement(tag);
   if(attrs){for(var k in attrs){var v=attrs[k];if(v==null||v===false)continue;
@@ -973,7 +956,6 @@ function ctlScore(c){var s=ctlStatus(c.id);if(s==='Ready')return evCount(c.id)>0
 function pct(list){if(!list.length)return 0;var t=0;list.forEach(function(c){t+=ctlScore(c);});return Math.round(100*t/list.length);}
 function nameOf(id){if(!id)return 'Someone';return state.names[id]||'Staff member';}
 
-/* ---------- Rules engine ---------- */
 function nextOccurrence(m,d){var now=new Date();var y=now.getFullYear();var t=new Date(y,m,d);var today=new Date(y,now.getMonth(),now.getDate());if(t<today)t=new Date(y+1,m,d);return t;}
 function deadlineAlerts(){
   var out=[];
@@ -1037,7 +1019,6 @@ function gateStatus(){
   return {open:gaps.length===0,gaps:gaps};
 }
 
-/* ---------- Writes ---------- */
 function logAudit(kind,target,text){
   if(!canWriteNow())return;
   state.db.collection('audit').add({at:isoNow(),by:state.uid||'',role:state.role,kind:kind,target:target,text:text}).catch(function(){});
@@ -1083,7 +1064,6 @@ function saveCfg(){
   state.db.doc('config/settings').set(n).then(function(){state.draft.cfg=null;logAudit('config','settings','Setup updated');toast('Setup saved.');}).catch(function(e){toast(errText(e));});
 }
 
-/* ---------- Subscriptions ---------- */
 function sub(q,fn){
   var to=setTimeout(function(){state.netNote=true;queueRender();},10000);
   var u=q.onSnapshot(function(s){clearTimeout(to);if(!s.metadata||!s.metadata.fromCache)state.netNote=false;fn(s);state.loading=false;queueRender();},
@@ -1113,7 +1093,6 @@ function askNames(ids){
   }).catch(function(){});
 }
 
-/* ---------- Rendering ---------- */
 function queueRender(){if(renderQueued)return;renderQueued=true;requestAnimationFrame(function(){renderQueued=false;render();});}
 function layerStyle(l){return '--lc:var(--lc-'+l+')';}
 function statusPill(s){return h('span',{class:'pill '+(s==='Ready'?'good':(s==='In progress'?'warn':''))},s);}
@@ -1131,7 +1110,6 @@ function field(id,label,value,onchange,opts){
   if(opts.from)extra.push(h('small',{class:'note from',id:id+'-from'},opts.from));
   return h('label',{for:id},label,inp,extra);
 }
-/* School lists: set once in School settings > Lists, offered in every form. Records keep their own copy of the text. */
 function schoolDraftList(k,b){var d=state.draft.school;return ((d&&d[k]!==undefined)?d[k]:((b&&b[k])||[])).map(function(x){return Object.assign({},x);});}
 function lsCourses(){return (school().courses||[]).filter(function(c){return c&&c.code;});}
 function lsCourse(code){code=String(code||'').trim().toUpperCase();return lsCourses().filter(function(c){return c.code===code;})[0]||null;}
@@ -1217,9 +1195,6 @@ function header(){
       h('div',{class:'toolbar'},find,h('label',{class:'role-pick',for:'role-sel'},'Viewing as',sel),SA&&window.OR_LOCAL?h('button',{type:'button',class:'btn alt small',onclick:function(){OR_LOCAL.lock();}},'Lock'):null)),
     null));
 }
-/* Menu v2 (1.9.25). Precedent: NAV/navGo/navActive (the menu only chooses tab, view and section) and todayKind (one role reading used by Today).
-   Invariant: the menu changes how things are shown (order, open or closed, hints, related steps), never what a role may do; every permission gate stays in the page itself, so nothing is hidden that a role could still reach.
-   Noise dropped: hover mega menus (poor on touch and for keyboards; a click disclosure is the accessible pattern), hiding pages by role, and a second set of page names. */
 var NAV_KIND={lead:'Principal view',office:'Office view',teacher:'Teacher view',viewer:'Read-only view'};
 var NAV_PLAN={
   lead:{order:['today','inspect','students','forms','scans','files','help','settings'],open:['inspect','students','forms','scans','files','help','settings']},
@@ -1255,7 +1230,6 @@ function sideNav(){
   kids.push(h('button',{type:'button',class:'nav-all',id:'nav-all',onclick:function(){state.navAll=!state.navAll;render();}},state.navAll?'Show only my sections':'Open all sections'));
   return h('nav',{class:'side noprint'+(state.menuOpen?' open':''),id:'side-nav','aria-label':'Main menu',onkeydown:arrows},kids);
 }
-/* Next steps and related pages (1.9.25): what to do next from this page, for this role and the selected student. */
 function relSid(){if(state.osrOpen&&state.osr[state.osrOpen])return state.osrOpen;return state.printSel&&state.osr[state.printSel]?state.printSel:null;}
 function relData(){
   var a=navActive(),k=a?a.it.k:'today',tk=todayKind(),sid=relSid(),nm=sid?who(sid):'',canO=canEditOsr(),canA=canEditAcad(),pr=roleCan('print'),st=[],rl=[],al=[];
@@ -1348,7 +1322,6 @@ function go(p){
   render();window.scrollTo(0,0);
 }
 
-/* ---- Dashboard ---- */
 
 function nextAction(c){
   var st=ctlStatus(c.id);var ev=evCount(c.id);var so=state.signoffs[c.id];
@@ -1494,7 +1467,6 @@ function viewDashboard(){
        'The evidence pack rebuilds from live data each time you open it.'].map(function(t){return h('li',null,t);})));
   return h('div',{class:'grid'},band,tiles,h('div',{class:'grid g-2'},layerCard,leftCard),h('div',{class:'grid g-2'},packCard,auto));
 }
-/* Search (Ctrl K): pages, sections, controls, courses, policies and students. Student names show only to roles that may see them. */
 var SEARCH_WORDS={today:'home tasks due',dashboard:'inspection readiness stamp',controls:'compliance evidence sign-off',osr:'student record files admission',students:'log-in outreach moodle import',print:'transcript report card ost print',files:'folders qa filing',pack:'inspector evidence pack',activity:'audit log history',guide:'manual help policies',school:'settings branding people lists',setup:'online school rules appendix g'};
 function searchIndex(){
   var out=[];
@@ -1537,7 +1509,6 @@ function searchBox(){
 document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&(e.key==='k'||e.key==='K')){e.preventDefault();if(state.search)closeSearch();else openSearch();}});
 function tile(label,num,sub){return h('div',{class:'card tile'},h('div',{class:'label'},label),h('div',{class:'num'},num),h('div',{class:'sub'},sub));}
 
-/* ---- Controls ---- */
 function controlRow(c,compact){
   var st=ctlStatus(c.id);var ev=evCount(c.id);var so=state.signoffs[c.id];
   var sel=h('select',{'aria-label':'Status of '+c.id,disabled:!canWriteNow(),onchange:function(e){changeStatus(c.id,e.target.value);}},STATUSES.map(function(s){var o=h('option',{value:s},s);if(s===st)o.selected=true;return o;}));
@@ -1613,7 +1584,6 @@ function drawer(id){
   return back;
 }
 
-/* ---- Students ---- */
 function viewStudents(){
   var c=cfg();var ids=Object.keys(state.students).sort();
   var rows=ids.map(function(id){var s=state.students[id];var f=studentFlags(s);return {id:id,s:s,f:f};});
@@ -1715,7 +1685,6 @@ function runImport(){
   step();
 }
 
-/* ---- Evidence pack ---- */
 function buildPack(){
   var c=cfg();var L=[];var gate=gateStatus();
   L.push('ONLINE PRIVATE SCHOOL: INSPECTION READINESS SUMMARY');L.push('Generated '+fmtTime(isoNow()));L.push('');
@@ -1756,14 +1725,10 @@ function viewPack(){
       }},'Copy summary'),h('span',{class:'note'},'Rebuilt from live data each time you open this tab. Paste it into the pre-inspection materials.')),ta));
 }
 
-var GUIDE={"notice": [["h", "A note from OnScholars"], ["p", "Thank you for choosing OnRecord. We built it at OnScholars Ltd., an Ontario K\u201312 consulting firm based in Mississauga, to help school leaders keep student records and Ministry compliance in good order, calmly and all year round. We believe every student record is a trust (amanah): it belongs to the student\u2019s story, and we hold it with care."], ["p", "Please take five minutes to read this notice. It explains, plainly, what OnRecord is, what it is not, and how we hope you will use it."], ["h2", "What OnRecord is"], ["ul", ["An organising and checking tool for the Ontario Student Record (OSR), transcripts (OST), Ministry compliance controls, evidence and school policies.", "Our good-faith reading of Ontario requirements as at 30 November 2026, written in everyday language.", "A set of prompts, reminders and checklists that help qualified people do their work well."]], ["h2", "What OnRecord is not"], ["ul", ["It is not legal advice, and it does not replace advice from a lawyer, an accountant or the Ministry of Education.", "It is not a Ministry of Education product. It is not endorsed by, approved by or affiliated with the Government of Ontario.", "It does not grant, promise or protect authority to grant credits toward the Ontario Secondary School Diploma (OSSD). Only the Ministry decides that, after its own inspection.", "A green status in OnRecord does not mean the Ministry will agree. It means your team has recorded that the work is done."]], ["h2", "Provisional guidance"], ["p", "Ontario policies change. Dates, forms and requirements in OnRecord are provisional until you check them against the current Ministry documents listed under Official references. Items marked \u201cto confirm\u201d need a direct answer from the Ministry, your OnSIS contact or legal counsel. Where OnRecord and a Ministry document differ, the Ministry document always prevails."], ["h2", "Who stays responsible"], ["ul", ["The principal remains responsible for the OSR and for the accuracy of transcripts and reports, as the Education Act and the OSR Guideline require.", "The school owner remains responsible for the school\u2019s compliance, its policies and its staff.", "Every decision about a student or a staff member stays with the qualified people at your school. OnRecord helps them record and check; it does not decide."]], ["h2", "Transparency about your data"], ["ul", ["Stand-alone edition: records are encrypted and kept in the browser on the computer where they are entered. OnScholars cannot see them. Hosting (for example on Hostinger) delivers the app only, never the records.", "Hosted console: records are saved in the shared storage of the owner\u2019s account and shown only to people the owner gives access to.", "OnRecord uses no advertising, no tracking and no third-party scripts. We never sell or share school data."]], ["h2", "Privacy law, in plain words"], ["p", "Ontario has no general privacy law for private-sector organisations. Whether the federal privacy law (PIPEDA) covers a private school depends on its activities: the federal Privacy Commissioner has found that a private school whose core activity was education was not covered. Whatever the legal answer for your school, OnScholars asks every school to follow fair information principles: collect only what you need, explain why, keep it safe, let families see their records, and dispose of records on schedule. Please confirm your own obligations with legal counsel."], ["h2", "Our commitment, and its limits"], ["p", "We review this guidance regularly and correct it when we learn of a change. To the extent the law allows, OnScholars Ltd. is not responsible for losses that come from relying on the guidance without checking it, from lost passcodes or missing backups, or from use outside the school\u2019s own policies. Where your school has a service agreement with OnScholars, that agreement governs."], ["h2", "Names and forms"], ["p", "Ontario Student Record, Ontario Student Transcript, OnSIS and the Ministry forms named here belong to the Government of Ontario (\u00a9 King\u2019s Printer for Ontario). OnRecord prints onto the official forms you obtain; it does not reproduce them."], ["note", "Last reviewed 30 November 2026. Questions or corrections are always welcome through your OnScholars consultant. OnScholars Ltd. \u00b7 Imagine, Inspire, Soar Beyond."]], "manual": [["h", "How-to manual"], ["p", "Short, step-by-step guides for the tasks people do most. Open the one you need."], ["h2", "Where did everything go?"], ["ul", ["Students and records, OSR register: Students, Student list.", "OSR register, Final marks: Students, Marks and transcripts (OST).", "OSR register, Lifecycle workflows (transfers, joining, leaving): Students, Transfers in and out.", "Online engagement: Students, Log-ins and outreach.", "Record folders, Inbox: Scanned documents.", "Record folders, vault and alerts: Paper and digital files, Digital files and vault.", "OSR register, Paper folders: Paper and digital files, Paper folders.", "OSR register, Inventory and print: Paper and digital files, OSR contents list and print.", "OSR register, Retention: Paper and digital files, Keep and destroy records.", "OSR register, Templates: Forms and printing, Templates.", "Print centre: Forms and printing, Print centre.", "Compliance, School dashboard: Inspection and reporting, Readiness overview.", "Controls: Inspection and reporting, Requirements checklist.", "Evidence pack: Inspection and reporting, Inspection evidence.", "Activity log: Inspection and reporting, Activity history.", "School settings, OnSIS setup: Inspection and reporting, OnSIS preparation (the settings page keeps its own copy too).", "Guide and policies: Help and policies.", "Not sure? Type the old name in the Find box at the top of any page."]], ["h2", "Who does what"], ["ul", ["Principal or CEO (Editor): sets up the school, approves policies, signs off controls, manages people and passcodes.", "Office or registrar (Contributor): keeps OSRs, course results and evidence up to date; prints transcripts.", "Teachers (Contributor or Viewer, as the school decides): add evidence for their courses and read guidance.", "Inspector or auditor (Viewer): reads records and the evidence pack without changing anything."]], ["task", "First day: set up your school", ["Open School settings, then School profile: enter the legal name, BSID (when issued), address, principal and contacts.", "Look and branding: add your logo, colours and button style. Press Save look and branding.", "People and roles: add each staff member with the lowest role they need.", "Security and authority: set the idle lock time and who may approve record changes.", "Rules and behaviour: confirm retention periods and reply times.", "Stand-alone edition only: System and backup, download your first encrypted backup and keep it on school-controlled storage."]], ["task", "Add a student and open the OSR", ["Students, Student list: press Add student.", "Enter the identity details exactly as on the official documents; the OEN when known.", "Record each OSR component as it is received (OSR folder, report cards, transcript, documentation file).", "Check the gaps list at the top and fix anything marked urgent."]], ["task", "Record results and print the transcript (OST)", ["Students, Student list: open the student, add each course with code, mark and credit, or import a CSV.", "Forms and printing, Print centre: choose the student and preview the transcript on the blank-form guide.", "First time on a printer: print the alignment test on plain paper, hold it over a blank form, and adjust calibration.", "Load the coloured blank OST form and print. Sign and file as your procedure requires."]], ["task", "File evidence for a compliance control", ["Inspection and reporting, Requirements checklist: open the control.", "Press Add evidence. Give it a clear title, the link to where the file lives, and a short note.", "Change the status when the work is done. The principal signs off.", "Evidence should be dated, named and easy for an inspector to open."]], ["task", "Keep the vault folders and check them", ["Paper and digital files, Digital files and vault: choose the folder that holds the vault, press Preview, then Create the vault folders. When students move up, leave, or change name, press Preview and then Move.", "File each document in the student\u2019s own folder, named Last,First_G09_Document-Type_date_v1.", "Press Check the vault now every working day. Look at each alert, fix the cause, and resolve it with a short note."]], ["task", "File a scanned or received document (Inbox)", ["Scanned documents.", "Press Scan a document (on a phone or tablet it opens the camera; take one picture per page), or press Upload files to the Inbox.", "Press Open on the file to look at it before you decide. Nothing is changed by looking.", "Check the student and the document type, then press Confirm. OnRecord names the file and moves it into the student\u2019s folder.", "If you are not sure, press Set aside for review. The file is not deleted: it moves to 01 Needs Review and is listed under Waiting for review, where Put back in Inbox returns it."]], ["task", "Approve a template before it is used", ["Forms and printing, Templates.", "Press View on the template. The blank Ministry PDF opens in a new tab. Check it is the right form and the right year.", "To check an updated or unfamiliar file, use Check a replacement template: choose the template and the new PDF. OnRecord shows the page count, size and fingerprint of both and says if they differ.", "Only the principal can press Approve, and only after the template has been viewed.", "If the template file ever changes, OnRecord shows Changed since approval and stops issuing it until it is viewed and approved again."]], ["task", "Print anything from one place (Print centre)", ["Forms and printing, Print centre.", "Under What do you want to print? choose a tile: Transcript (OST), Report card, Scan cover sheet, Paper folder label, OSR contents list, OSR log report, Transfer forms, Destruction certificate, Inspection evidence or Blank Ministry forms.", "Tiles that need a student show a Student list. Press the print button on the page that opens.", "Transfer forms, Destruction certificate, Inspection evidence and Blank Ministry forms open the page where that document is made; the tile tells you where."]], ["task", "Print a report card (Grades 9\u201312)", ["Forms and printing, Print centre: choose the student.", "In the Print centre, choose the Report card tile and check the template is approved (see Approve a template before it is used).", "Press Open the report card as a PDF. It is the Ministry\u2019s own page with the student\u2019s details filled in.", "Print it from the new tab at 100% (Actual size) on plain or coloured paper, then file the printed copy and save a PDF copy in the student\u2019s folder."]], ["task", "Prepare for a Ministry inspection", ["Read Best practices, Preparing for a Ministry inspection.", "Close every gap shown on the Dashboard; the Inspection gate opens when all controls are ready, evidenced and signed off.", "Inspection and reporting, Inspection evidence: copy the summary into your pre-inspection materials.", "Give the inspector a Viewer account if they will review records on screen."]], ["task", "Prepare OnSIS submissions", ["School settings, OnSIS setup: complete the school details and the missing-data list.", "Use the Ministry\u2019s current OnSIS specifications from the OnSIS help desk; OnRecord shows what is still missing."]], ["task", "Back up and restore (stand-alone edition)", ["System and backup: Download encrypted backup. Name it with the date.", "Keep two copies on school-controlled storage, never on a personal device.", "Once a term, test a restore on a spare browser so you know it works.", "The backup is protected by your passcode. If the passcode is lost, the backup cannot be opened."]], ["task", "When someone joins or leaves", ["Joining: add them in People and roles with the lowest role they need; ask them to read and acknowledge the Staff Code of Conduct.", "Leaving: remove their account the same day, change any shared passwords, and record the date."]], ["task", "Adopt a policy and record acknowledgements", ["Guide and policies, Policy library: preview an OnScholars model template.", "Press Adopt and adapt. Edit it to fit your school, set the version, approver, effective date and review date, then mark it Approved.", "Record each staff acknowledgement with name and date, or link to where signed copies are kept.", "Print or save as PDF for your binder."]]], "security": [["h", "Security and privacy"], ["p", "Good security is mostly good habits. OnRecord does its part; these pages explain your part, simply."], ["h2", "How OnRecord protects records"], ["ul", ["Encryption: in the stand-alone edition every record is encrypted on the device (AES-256). Without the passcode the stored data is unreadable.", "Passcodes are never stored; only a protected key is.", "Automatic lock after the idle time you set, and a slow-down after repeated wrong passcodes.", "When hosted, the site uses HTTPS only and strict browser security settings, and loads no outside scripts.", "Every change is written to the Activity log with who and when."]], ["h2", "What only your school can do"], ["ul", ["Use a passphrase of four or more unrelated words. Never share accounts.", "Lock the screen whenever you step away. Use a device with full-disk encryption and current updates.", "Give each person the lowest role they need. Remove leavers on their last day.", "Back up weekly; keep two copies on school-controlled storage; test a restore each term.", "Never email or message OSR content. Share a link to a secured folder instead.", "Do not paste student personal information into AI tools or websites the school has not approved.", "Collect only what you need, and dispose of records on the schedule in Rules and behaviour."]], ["h2", "If something goes wrong"], ["ol", ["Contain it: lock the account, recover the device, stop the sharing.", "Tell the principal the same day.", "Write down what happened, when, what information and whose.", "Assess the risk to the people affected and decide, with advice, whether to inform families.", "Fix the cause and record the lesson learned."]], ["h2", "Honest limits"], ["ul", ["The stand-alone edition keeps records in one browser on one computer. Two computers do not share data.", "A lost passcode without a backup means lost records. No one, including OnScholars, can recover them.", "Someone with the device and enough time could try to guess a weak passcode. Strong passphrases matter.", "For several staff working on the same records at once, plan for the server edition with Canadian hosting."]]], "practice": [["h", "Best practices"], ["p", "What well-run Ontario schools do, in brief. These are OnScholars recommendations; the Ministry documents set the actual requirements."], ["h2", "Records"], ["ul", ["Write it down when it happens, with the date and your name. A record made later is weaker evidence.", "One source of truth: if a mark changes, change it in OnRecord first and keep the reason.", "Keep the OSR complete and tidy: an inspector should find any document in under a minute.", "Follow the transfer and retention rules in the OSR Guideline; never discard a record early."]], ["h2", "Evidence"], ["ul", ["Evidence is what lets someone else see that the work was done: a dated document, a log, a sample of student work, a signed form.", "Store files in the school\u2019s secured folders and link them in OnRecord. Do not keep copies on personal devices.", "Name files the same way every time, for example 2026-09-15_Course-outline_ENG4U.pdf.", "Review evidence each term; remove duplicates and mark anything out of date."]], ["h2", "Assessment and reporting"], ["ul", ["Base grades on observations, conversations and student products (Growing Success).", "Report cards must contain the minimum information Growing Success lists; inspectors check this.", "Keep final evaluations, marking schemes and samples of student work for each credit course."]], ["h2", "Online and asynchronous delivery"], ["ul", ["Make attendance and engagement visible: dated logins, submissions and teacher contact records.", "Show how each course delivers its full scheduled learning time, and keep the plan on file.", "Keep secure, identity-checked arrangements for final evaluations."]], ["h2", "Preparing for a Ministry inspection"], ["ul", ["Before an inspection, the Ministry asks for a completed Private School Pre-Inspection Report and your school course calendar with its checklist, sent by email.", "The inspection report checks the school against Ontario Schools K\u201312, Growing Success, the OSR Guideline, the OST Manual, the curriculum documents and the relevant Policy/Program Memoranda.", "Be ready all year: keep the Dashboard green, the evidence pack current, and one person named to host the inspector.", "After the visit, record each finding in OnRecord with an owner and a date, and keep the evidence that it was fixed."]], ["h2", "Staff conduct"], ["ul", ["Adopt a written Staff Code of Conduct, have every staff member acknowledge it each year, and keep the acknowledgements.", "Run police record checks (vulnerable sector) before hire and on a regular cycle; Ministry guidance invites parents to ask about them.", "Teach and refresh the duty to report suspected child abuse or neglect every year."]]]};
+var GUIDE={"notice": [["h", "A note from OnScholars"], ["p", "Thank you for choosing OnRecord. We built it at OnScholars Ltd., an Ontario K\u201312 consulting firm based in Mississauga, to help school leaders keep student records and Ministry compliance in good order, calmly and all year round. We believe every student record is a trust (amanah): it belongs to the student\u2019s story, and we hold it with care."], ["p", "Please take five minutes to read this notice. It explains, plainly, what OnRecord is, what it is not, and how we hope you will use it."], ["h2", "What OnRecord is"], ["ul", ["An organising and checking tool for the Ontario Student Record (OSR), transcripts (OST), Ministry compliance controls, evidence and school policies.", "Our good-faith reading of Ontario requirements as at 30 November 2026, written in everyday language.", "A set of prompts, reminders and checklists that help qualified people do their work well."]], ["h2", "What OnRecord is not"], ["ul", ["It is not legal advice, and it does not replace advice from a lawyer, an accountant or the Ministry of Education.", "It is not a Ministry of Education product. It is not endorsed by, approved by or affiliated with the Government of Ontario.", "It does not grant, promise or protect authority to grant credits toward the Ontario Secondary School Diploma (OSSD). Only the Ministry decides that, after its own inspection.", "A green status in OnRecord does not mean the Ministry will agree. It means your team has recorded that the work is done."]], ["h2", "Provisional guidance"], ["p", "Ontario policies change. Dates, forms and requirements in OnRecord are provisional until you check them against the current Ministry documents listed under Official references. Items marked \u201cto confirm\u201d need a direct answer from the Ministry, your OnSIS contact or legal counsel. Where OnRecord and a Ministry document differ, the Ministry document always prevails."], ["h2", "Who stays responsible"], ["ul", ["The principal remains responsible for the OSR and for the accuracy of transcripts and reports, as the Education Act and the OSR Guideline require.", "The school owner remains responsible for the school\u2019s compliance, its policies and its staff.", "Every decision about a student or a staff member stays with the qualified people at your school. OnRecord helps them record and check; it does not decide."]], ["h2", "Transparency about your data"], ["ul", ["Stand-alone edition: records are encrypted and kept in the browser on the computer where they are entered. OnScholars cannot see them. The app itself holds no records.", "Hosted console: records are saved in the shared storage of the owner\u2019s account and shown only to people the owner gives access to.", "OnRecord uses no advertising, no tracking and no third-party scripts. We never sell or share school data."]], ["h2", "Privacy law, in plain words"], ["p", "Ontario has no general privacy law for private-sector organisations. Whether the federal privacy law (PIPEDA) covers a private school depends on its activities: the federal Privacy Commissioner has found that a private school whose core activity was education was not covered. Whatever the legal answer for your school, OnScholars asks every school to follow fair information principles: collect only what you need, explain why, keep it safe, let families see their records, and dispose of records on schedule. Please confirm your own obligations with legal counsel."], ["h2", "Our commitment, and its limits"], ["p", "We review this guidance regularly and correct it when we learn of a change. To the extent the law allows, OnScholars Ltd. is not responsible for losses that come from relying on the guidance without checking it, from lost passcodes or missing backups, or from use outside the school\u2019s own policies. Where your school has a service agreement with OnScholars, that agreement governs."], ["h2", "Names and forms"], ["p", "Ontario Student Record, Ontario Student Transcript, OnSIS and the Ministry forms named here belong to the Government of Ontario (\u00a9 King\u2019s Printer for Ontario). OnRecord prints onto the official forms you obtain; it does not reproduce them."], ["note", "Last reviewed 30 November 2026. Questions or corrections are always welcome through your OnScholars consultant. OnScholars Ltd. \u00b7 Imagine, Inspire, Soar Beyond."]], "manual": [["h", "How-to manual"], ["p", "Short, step-by-step guides for the tasks people do most. Open the one you need."], ["h2", "Where did everything go?"], ["ul", ["Students and records, OSR register: Students, Student list.", "OSR register, Final marks: Students, Marks and transcripts (OST).", "OSR register, Lifecycle workflows (transfers, joining, leaving): Students, Transfers in and out.", "Online engagement: Students, Log-ins and outreach.", "Record folders, Inbox: Scanned documents.", "Record folders, vault and alerts: Paper and digital files, Digital files and vault.", "OSR register, Paper folders: Paper and digital files, Paper folders.", "OSR register, Inventory and print: Paper and digital files, OSR contents list and print.", "OSR register, Retention: Paper and digital files, Keep and destroy records.", "OSR register, Templates: Forms and printing, Templates.", "Print centre: Forms and printing, Print centre.", "Compliance, School dashboard: Inspection and reporting, Readiness overview.", "Controls: Inspection and reporting, Requirements checklist.", "Evidence pack: Inspection and reporting, Inspection evidence.", "Activity log: Inspection and reporting, Activity history.", "School settings, OnSIS setup: Inspection and reporting, OnSIS preparation (the settings page keeps its own copy too).", "Guide and policies: Help and policies.", "Not sure? Type the old name in the Find box at the top of any page."]], ["h2", "Who does what"], ["ul", ["Principal or CEO (Editor): sets up the school, approves policies, signs off controls, manages people and passcodes.", "Office or registrar (Contributor): keeps OSRs, course results and evidence up to date; prints transcripts.", "Teachers (Contributor or Viewer, as the school decides): add evidence for their courses and read guidance.", "Inspector or auditor (Viewer): reads records and the evidence pack without changing anything."]], ["task", "First day: set up your school", ["Open School settings, then School profile: enter the legal name, BSID (when issued), address, principal and contacts.", "Look and branding: add your logo, colours and button style. Press Save look and branding.", "People and roles: add each staff member with the lowest role they need.", "Security and authority: set the idle lock time and who may approve record changes.", "Rules and behaviour: confirm retention periods and reply times.", "Stand-alone edition only: System and backup, download your first encrypted backup and keep it on school-controlled storage."]], ["task", "Add a student and open the OSR", ["Students, Student list: press Add student.", "Enter the identity details exactly as on the official documents; the OEN when known.", "Record each OSR component as it is received (OSR folder, report cards, transcript, documentation file).", "Check the gaps list at the top and fix anything marked urgent."]], ["task", "Record results and print the transcript (OST)", ["Students, Student list: open the student, add each course with code, mark and credit, or import a CSV.", "Forms and printing, Print centre: choose the student and preview the transcript on the blank-form guide.", "First time on a printer: print the alignment test on plain paper, hold it over a blank form, and adjust calibration.", "Load the coloured blank OST form and print. Sign and file as your procedure requires."]], ["task", "File evidence for a compliance control", ["Inspection and reporting, Requirements checklist: open the control.", "Press Add evidence. Give it a clear title, the link to where the file lives, and a short note.", "Change the status when the work is done. The principal signs off.", "Evidence should be dated, named and easy for an inspector to open."]], ["task", "Keep the vault folders and check them", ["Paper and digital files, Digital files and vault: choose the folder that holds the vault, press Preview, then Create the vault folders. When students move up, leave, or change name, press Preview and then Move.", "File each document in the student\u2019s own folder, named Last,First_G09_Document-Type_date_v1.", "Press Check the vault now every working day. Look at each alert, fix the cause, and resolve it with a short note."]], ["task", "File a scanned or received document (Inbox)", ["Scanned documents.", "Press Scan a document (on a phone or tablet it opens the camera; take one picture per page), or press Upload files to the Inbox.", "Press Open on the file to look at it before you decide. Nothing is changed by looking.", "Check the student and the document type, then press Confirm. OnRecord names the file and moves it into the student\u2019s folder.", "If you are not sure, press Set aside for review. The file is not deleted: it moves to 01 Needs Review and is listed under Waiting for review, where Put back in Inbox returns it."]], ["task", "Approve a template before it is used", ["Forms and printing, Templates.", "Press View on the template. The blank Ministry PDF opens in a new tab. Check it is the right form and the right year.", "To check an updated or unfamiliar file, use Check a replacement template: choose the template and the new PDF. OnRecord shows the page count, size and fingerprint of both and says if they differ.", "Only the principal can press Approve, and only after the template has been viewed.", "If the template file ever changes, OnRecord shows Changed since approval and stops issuing it until it is viewed and approved again."]], ["task", "Print anything from one place (Print centre)", ["Forms and printing, Print centre.", "Under What do you want to print? choose a tile: Transcript (OST), Report card, Scan cover sheet, Paper folder label, OSR contents list, OSR log report, Transfer forms, Destruction certificate, Inspection evidence or Blank Ministry forms.", "Tiles that need a student show a Student list. Press the print button on the page that opens.", "Transfer forms, Destruction certificate, Inspection evidence and Blank Ministry forms open the page where that document is made; the tile tells you where."]], ["task", "Print a report card (Grades 9\u201312)", ["Forms and printing, Print centre: choose the student.", "In the Print centre, choose the Report card tile and check the template is approved (see Approve a template before it is used).", "Press Open the report card as a PDF. It is the Ministry\u2019s own page with the student\u2019s details filled in.", "Print it from the new tab at 100% (Actual size) on plain or coloured paper, then file the printed copy and save a PDF copy in the student\u2019s folder."]], ["task", "Prepare for a Ministry inspection", ["Read Best practices, Preparing for a Ministry inspection.", "Close every gap shown on the Dashboard; the Inspection gate opens when all controls are ready, evidenced and signed off.", "Inspection and reporting, Inspection evidence: copy the summary into your pre-inspection materials.", "Give the inspector a Viewer account if they will review records on screen."]], ["task", "Prepare OnSIS submissions", ["School settings, OnSIS setup: complete the school details and the missing-data list.", "Use the Ministry\u2019s current OnSIS specifications from the OnSIS help desk; OnRecord shows what is still missing."]], ["task", "Back up and restore (stand-alone edition)", ["System and backup: Download encrypted backup. Name it with the date.", "Keep two copies on school-controlled storage, never on a personal device.", "Once a term, test a restore on a spare browser so you know it works.", "The backup is protected by your passcode. If the passcode is lost, the backup cannot be opened."]], ["task", "When someone joins or leaves", ["Joining: add them in People and roles with the lowest role they need; ask them to read and acknowledge the Staff Code of Conduct.", "Leaving: remove their account the same day, change any shared passwords, and record the date."]], ["task", "Adopt a policy and record acknowledgements", ["Guide and policies, Policy library: preview an OnScholars model template.", "Press Adopt and adapt. Edit it to fit your school, set the version, approver, effective date and review date, then mark it Approved.", "Record each staff acknowledgement with name and date, or link to where signed copies are kept.", "Print or save as PDF for your binder."]]], "security": [["h", "Security and privacy"], ["p", "Good security is mostly good habits. OnRecord does its part; these pages explain your part, simply."], ["h2", "How OnRecord protects records"], ["ul", ["Encryption: in the stand-alone edition every record is encrypted on the device (AES-256). Without the passcode the stored data is unreadable.", "Passcodes are never stored; only a protected key is.", "Automatic lock after the idle time you set, and a slow-down after repeated wrong passcodes.", "When hosted, the site uses HTTPS only and strict browser security settings, and loads no outside scripts.", "Every change is written to the Activity log with who and when."]], ["h2", "What only your school can do"], ["ul", ["Use a passphrase of four or more unrelated words. Never share accounts.", "Lock the screen whenever you step away. Use a device with full-disk encryption and current updates.", "Give each person the lowest role they need. Remove leavers on their last day.", "Back up weekly; keep two copies on school-controlled storage; test a restore each term.", "Never email or message OSR content. Share a link to a secured folder instead.", "Do not paste student personal information into AI tools or websites the school has not approved.", "Collect only what you need, and dispose of records on the schedule in Rules and behaviour."]], ["h2", "If something goes wrong"], ["ol", ["Contain it: lock the account, recover the device, stop the sharing.", "Tell the principal the same day.", "Write down what happened, when, what information and whose.", "Assess the risk to the people affected and decide, with advice, whether to inform families.", "Fix the cause and record the lesson learned."]], ["h2", "Honest limits"], ["ul", ["The stand-alone edition keeps records in one browser on one computer. Two computers do not share data.", "A lost passcode without a backup means lost records. No one, including OnScholars, can recover them.", "Someone with the device and enough time could try to guess a weak passcode. Strong passphrases matter.", "For several staff working on the same records at once, plan for the server edition with Canadian hosting."]]], "practice": [["h", "Best practices"], ["p", "What well-run Ontario schools do, in brief. These are OnScholars recommendations; the Ministry documents set the actual requirements."], ["h2", "Records"], ["ul", ["Write it down when it happens, with the date and your name. A record made later is weaker evidence.", "One source of truth: if a mark changes, change it in OnRecord first and keep the reason.", "Keep the OSR complete and tidy: an inspector should find any document in under a minute.", "Follow the transfer and retention rules in the OSR Guideline; never discard a record early."]], ["h2", "Evidence"], ["ul", ["Evidence is what lets someone else see that the work was done: a dated document, a log, a sample of student work, a signed form.", "Store files in the school\u2019s secured folders and link them in OnRecord. Do not keep copies on personal devices.", "Name files the same way every time, for example 2026-09-15_Course-outline_ENG4U.pdf.", "Review evidence each term; remove duplicates and mark anything out of date."]], ["h2", "Assessment and reporting"], ["ul", ["Base grades on observations, conversations and student products (Growing Success).", "Report cards must contain the minimum information Growing Success lists; inspectors check this.", "Keep final evaluations, marking schemes and samples of student work for each credit course."]], ["h2", "Online and asynchronous delivery"], ["ul", ["Make attendance and engagement visible: dated logins, submissions and teacher contact records.", "Show how each course delivers its full scheduled learning time, and keep the plan on file.", "Keep secure, identity-checked arrangements for final evaluations."]], ["h2", "Preparing for a Ministry inspection"], ["ul", ["Before an inspection, the Ministry asks for a completed Private School Pre-Inspection Report and your school course calendar with its checklist, sent by email.", "The inspection report checks the school against Ontario Schools K\u201312, Growing Success, the OSR Guideline, the OST Manual, the curriculum documents and the relevant Policy/Program Memoranda.", "Be ready all year: keep the Dashboard green, the evidence pack current, and one person named to host the inspector.", "After the visit, record each finding in OnRecord with an owner and a date, and keep the evidence that it was fixed."]], ["h2", "Staff conduct"], ["ul", ["Adopt a written Staff Code of Conduct, have every staff member acknowledge it each year, and keep the acknowledgements.", "Run police record checks (vulnerable sector) before hire and on a regular cycle; Ministry guidance invites parents to ask about them.", "Teach and refresh the duty to report suspected child abuse or neglect every year."]]]};
 var POLICY_TPL=[{"id": "code", "title": "Staff Code of Conduct", "cat": "Staff", "body": "# Staff Code of Conduct\n[School name] · Version [x.x] · Effective [date] · Review by [date]\n\n## 1. Purpose\nThis Code sets out how everyone who works or volunteers at [School name] is expected to behave. It protects students, families, staff and the integrity of the credits we grant. It applies on campus, online, and anywhere staff represent the school.\n\n## 2. Our values\n- Care: the safety and dignity of every student come first.\n- Integrity: we are honest in our records, marks and words.\n- Respect: we treat every person fairly and without discrimination, as the Ontario Human Rights Code requires.\n- Excellence: we prepare well, keep learning and keep our promises.\n\n## 3. Safety and the duty to report\n- Anyone who has reasonable grounds to suspect a child may be in need of protection must report it promptly and directly to a children's aid society, as the Child, Youth and Family Services Act requires. This duty cannot be passed to someone else. Tell the principal as well, after you report.\n- Report any safety concern, injury or threat to the principal the same day.\n- Do not be alone with a student in a closed space or a private online room without a reason the school has approved.\n\n## 4. Professional boundaries, in person and online\n- Communicate with students and families only through school-approved channels and accounts.\n- Do not connect with current students on personal social media, personal phone numbers or private messaging apps.\n- Live sessions follow the school's online-teaching rules (approved platform, notice to families, recording rules).\n- No gifts, favours or private tutoring for payment with your own students without written approval.\n\n## 5. Records, marks and credit integrity\n- Record attendance, assessment and achievement truthfully and on time.\n- Never change a mark, attendance record or OSR document without the approved process and a written reason.\n- Base marks on evidence of learning, as Growing Success sets out. Report academic dishonesty through the school's procedure.\n- Falsifying or backdating records is serious misconduct and can put the school's authority to grant credits at risk.\n\n## 6. Privacy and confidentiality\n- Use student and family information only for your work, and only what you need.\n- Keep the OSR confidential. Access follows the OSR Guideline and school procedure.\n- Do not email OSR content or put student personal information into unapproved apps, AI tools or personal devices.\n- Lock your screen when you step away. Report a lost device or a privacy mistake to the principal at once.\n\n## 7. Use of technology and AI\n- Use school accounts and approved tools only.\n- AI tools may help with planning but never replace professional judgement, and must not receive student personal information unless the school has approved the tool for that use.\n\n## 8. Conflicts of interest\nDeclare in writing any relationship, business or activity that could affect, or seem to affect, your judgement at work.\n\n## 9. Speaking up\nRaise concerns about safety, records or conduct with the principal or owner. The school will not tolerate retaliation against anyone who raises a concern in good faith.\n\n## 10. Breaches\nBreaches are taken seriously and may lead to retraining, discipline or dismissal, and, where the law requires, reports to authorities.\n\n## 11. Acknowledgement\nI have read this Code, I understand it, and I agree to follow it.\nName: ____________________ Signature: ____________________ Date: __________"}, {"id": "aup", "title": "Acceptable Use of Technology (staff)", "cat": "Technology", "body": "# Acceptable Use of Technology (staff)\n[School name] · Version [x.x] · Effective [date]\n\n## Purpose\nTo keep school systems, student information and staff safe while we teach and work online.\n\n## Accounts and access\n- Use only your own school account. Never share passwords or passcodes.\n- Turn on two-step sign-in wherever the school offers it.\n- Lock your screen when you step away; sign out on shared computers.\n\n## Devices\n- Use devices with screen lock, full-disk encryption and current updates.\n- Do not store student records on personal devices or personal cloud accounts.\n- Report a lost or stolen device to the principal immediately.\n\n## Communication\n- Use school email and the approved learning platform for all contact with students and families.\n- Be courteous, professional and clear. Assume any message may be read by others.\n\n## Information\n- Collect and share only what is needed. Never email OSR content.\n- Do not upload student personal information to unapproved websites or AI tools.\n\n## Monitoring\nSchool systems may be logged and reviewed to keep them secure, in line with school policy.\n\n## Acknowledgement\nName: ____________________ Signature: ____________________ Date: __________"}, {"id": "records", "title": "Student Records and Privacy", "cat": "Records", "body": "# Student Records and Privacy\n[School name] · Version [x.x] · Effective [date]\n\n## Purpose\nTo keep accurate, complete and secure student records, in line with the Ontario Student Record (OSR) Guideline and fair information principles.\n\n## Responsibilities\n- The principal is responsible for establishing, maintaining, transferring and disposing of OSRs.\n- Staff with access use records only for improving the instruction of the student and other permitted purposes.\n\n## What we collect\nOnly the information needed to enrol, teach, assess, report and keep students safe. We explain the purpose to families at enrolment.\n\n## Access\n- Students and parents of students who are minors may review the OSR as the Guideline allows.\n- Access is logged. Requests to correct a record are answered in writing.\n\n## Storage and security\n- Records are kept in OnRecord and in the school's secured folders only.\n- Backups are encrypted and kept on school-controlled storage.\n\n## Transfer, retention and disposal\n- OSRs are transferred to another school only as the OSR Guideline sets out.\n- Records are kept and disposed of on the retention schedule; disposal is recorded.\n\n## Privacy incidents\nAny loss or wrongful sharing of information is reported to the principal the same day, recorded, and followed up.\n\n## Contact\nQuestions about records: [principal name, school email]."}, {"id": "comm", "title": "Online Communication with Students and Families", "cat": "Online", "body": "# Online Communication with Students and Families\n[School name] · Version [x.x] · Effective [date]\n\n## Channels\n- Students: the learning platform and school email only.\n- Families: school email, the learning platform and school phone.\n\n## Response times\n- Teachers reply to student questions within [48] school hours.\n- Urgent concerns about safety go to the principal the same day.\n\n## Live sessions\n- Held only on the approved platform, with notice to families.\n- Recording follows the school's rules, and recordings are stored in school accounts only.\n\n## Tone and boundaries\n- Professional, kind and clear. No private messaging apps or personal social media.\n- Keep messages about learning and school matters.\n\n## Records\nImportant messages about attendance, achievement or wellbeing are saved to the student's file as the school's procedure requires."}];
 function todayIso(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
-/* ---- Guide & policies (notice, manual, security, best practice, policy library, references) ---- */
 var G_SECS=[['notice','Notice'],['news','What’s new'],['manual','How-to manual'],['security','Security and privacy'],['practice','Best practices'],['policies','Policy library'],['refs','Official references']];
-/* ---- Contextual guidance (catalogue: src/guidance/catalogue.json, embedded by tools/build.py) ----
-   Precedent: GUIDE + gBlocks (content as data, one renderer, shipped inside the app so it works offline).
-   Each item maps to screens; a screen id is a tab, or tab.section (an item for 'osr' shows on every OSR screen). */
 var GUIDANCE={"version":"2026.12.3","released":"2026-12-03","approvedBy":"OnScholars Ltd. (content owner for Ministry and app guidance)","labels":{"req":"Ministry requirement","school":"School policy","app":"How to use OnRecord","rec":"OnScholars recommendation"},"schoolTypes":{"credit":"Private school granting OSSD credits (inspected)","noncredit":"Private school not granting credits","other":"Other school"},"refs":{"osr":{"title":"Ontario Student Record (OSR) Guideline, 2000 (revised 2020)","org":"Ontario Ministry of Education","url":"https://www.ontario.ca/page/ontario-student-record-osr-guideline","covers":"Contents, access, use, transfer, retirement, retention and correction of the OSR.","revised":"September 2020 (sections 6.1, 6.2 and appendices H and I)","verified":"2026-12-02"},"ost":{"title":"Ontario Student Transcript (OST) manual","org":"Ontario Ministry of Education","url":"https://www.ontario.ca/page/ontario-student-transcript-manual","covers":"How the transcript is completed and maintained.","revised":"","verified":"2026-12-02"},"rct":{"title":"Elementary and secondary report card templates","org":"Ontario Ministry of Education","url":"https://www.ontario.ca/page/elementary-and-secondary-report-card-templates","covers":"Current provincial report card templates, by grade band and school year.","revised":"Secondary templates dated 2026/09","verified":"2026-12-02"},"k12rec":{"title":"Ontario Schools, K–12: Student records, attendance and transfers","org":"Ontario Ministry of Education","url":"https://www.ontario.ca/document/ontario-schools-kindergarten-grade-12-policy-and-program-requirements/student-records","covers":"Policy requirements for student records, attendance and transfers.","revised":"","verified":"2026-12-02"},"k12":{"title":"Ontario Schools, Kindergarten to Grade 12: Policy and Program Requirements","org":"Ontario Ministry of Education","url":"https://www.ontario.ca/document/ontario-schools-kindergarten-grade-12-policy-and-program-requirements","covers":"Diploma, credits, records and program requirements.","revised":"","verified":"2026-11-30"},"psm":{"title":"Private Schools: Policy and Procedures Manual","org":"Ontario Ministry of Education","url":"https://www.ontario.ca/page/private-schools-policy-and-procedures-manual-0","covers":"How private schools operate; inspection and credit-granting. It does not cover the OSR, OST or report cards.","revised":"Published 2013","verified":"2026-12-02"},"psm-denial":{"title":"Denial or revocation of the authority to grant credits","org":"Ontario Ministry of Education","url":"https://ontario.ca/files/2023-09/edu-denial-revocation-authority-grant-credits-2022-2023-en-2023-09-19.pdf","covers":"Replaces pages 28–31 of the Private Schools Manual.","revised":"2023","verified":"2026-11-30"},"noi":{"title":"Notice of intention to operate a private school","org":"Ontario Ministry of Education","url":"https://ontario.ca/page/private-schools-notice-intention-operate-private-school","covers":"Annual notice, pre-inspection report and course calendar checklist.","revised":"","verified":"2026-11-30"},"gs":{"title":"Growing Success: Assessment, Evaluation and Reporting (2010)","org":"Ontario Ministry of Education","url":"https://www.ontario.ca/page/growing-success-assessment-evaluation-and-reporting-ontario-schools-kindergarten-grade-12","covers":"Assessment, evaluation and report cards.","revised":"","verified":"2026-12-02"},"edact":{"title":"Education Act, R.S.O. 1990, c. E.2","org":"Ontario e-Laws","url":"https://www.ontario.ca/laws/statute/90e02","covers":"Section 16 (private schools) and section 266 (pupil records).","revised":"","verified":"2026-11-30"},"cyfsa":{"title":"Child, Youth and Family Services Act, 2017","org":"Ontario e-Laws","url":"https://www.ontario.ca/laws/statute/17c14","covers":"Duty to report a child who may be in need of protection.","revised":"","verified":"2026-11-30"},"ipc-leg":{"title":"Ontario's access and privacy legislation (education)","org":"Information and Privacy Commissioner of Ontario","url":"https://www.ipc.on.ca/en/education/ontarios-access-and-privacy-legislation","covers":"Which privacy law applies to school boards and to private schools.","revised":"","verified":"2026-12-02"},"ipc-collect":{"title":"Collecting personal information (education)","org":"Information and Privacy Commissioner of Ontario","url":"https://www.ipc.on.ca/en/education/collecting-personal-information","covers":"OSR and non-OSR information for school boards under MFIPPA.","revised":"","verified":"2026-12-02"},"pipeda":{"title":"PIPEDA and schools","org":"Office of the Privacy Commissioner of Canada","url":"https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/02_05_d_25/","covers":"When federal privacy law applies to schools.","revised":"","verified":"2026-11-30"},"onsis":{"title":"OnSIS help desk","org":"Ontario Ministry of Education","url":"mailto:ONSIS_SISON@ontario.ca","covers":"Submission schedule and current specifications.","revised":"","verified":"2026-11-30"}},"items":[{"id":"guidance-about","label":"app","screens":["guide"],"title":"How guidance works in OnRecord","text":"Each page has a Guidance panel like this one. Every item carries a label: Ministry requirement, School policy, How to use OnRecord, or OnScholars recommendation. A recommendation is never a legal requirement.\nEach source shows the date OnScholars last checked it. Where OnRecord and a Ministry document differ, the Ministry document prevails. OnRecord helps your team record and check; decisions stay with your principal and other authorized staff.","refs":[],"owner":"OnScholars"},{"id":"dashboard-reading","label":"app","screens":["dashboard"],"title":"What the school dashboard tells you","text":"The school dashboard counts what your team has recorded: controls, evidence, student files and gaps. The readiness stamp turns green only when every control is ready, has evidence, and the principal has signed off where needed.\nThe stamp is your school’s self-check. It does not mean the Ministry agrees. Work down the list of what is left, starting with anything marked urgent.","refs":[],"owner":"OnScholars"},{"id":"warning-not-breach","label":"rec","screens":["dashboard","controls","pack","osr.inventory","files"],"title":"A warning is a prompt to check, not a breach","text":"OnRecord's warnings point to something a person should look at. Only an authorized review at your school, or a Ministry inspection, can confirm a compliance finding.\nFor each finding, record an owner, a due date and the next action, and keep the evidence that it was fixed.","refs":[],"owner":"OnScholars"},{"id":"controls-evidence","label":"app","screens":["controls"],"title":"Recording a control and its evidence","text":"Open a control, add evidence with a clear title, a link to where the file is kept and a short note, then change its status when the work is done.\nThe principal signs off. Good evidence is dated, named and easy for an inspector to open.","refs":[],"owner":"OnScholars"},{"id":"inspection-basis","label":"req","screens":["controls","pack"],"schoolTypes":["credit"],"title":"What a Ministry inspection looks at","text":"Before an inspection, the Ministry asks for a completed pre-inspection report and your course calendar with its checklist.\nThe inspection checks the school against Ontario Schools K–12, Growing Success, the OSR Guideline, the OST manual, the curriculum documents and the relevant policy memoranda. The Ministry alone decides on the authority to grant credits.","refs":[{"ref":"noi"},{"ref":"psm"},{"ref":"psm-denial"},{"ref":"k12"},{"ref":"gs"}],"owner":"OnScholars"},{"id":"pack-use","label":"app","screens":["pack"],"title":"Using the evidence pack","text":"The pack lists every control with its status, evidence and sign-off. Copy the summary into your pre-inspection materials.\nIf an inspector will review records on screen, give them a Viewer account, which can read but not change anything.","refs":[],"owner":"OnScholars"},{"id":"osr-what","label":"req","screens":["osr"],"schoolTypes":["credit"],"title":"What the OSR is, and who is responsible","text":"The Ontario Student Record (OSR) is the official record of a student's education. Its parts include the OSR folder, report cards, the Ontario Student Transcript (OST) for secondary students, the documentation file and the office index card.\nThe principal is responsible for establishing, maintaining, transferring and disposing of OSRs.","refs":[{"ref":"osr","at":"Sections 2 and 3"},{"ref":"edact","at":"Section 266"}],"owner":"OnScholars"},{"id":"osr-noncredit","label":"rec","screens":["osr"],"schoolTypes":["noncredit","other"],"title":"OSRs at a school that does not grant credits","text":"The Information and Privacy Commissioner notes that private and First Nations schools may choose to create OSRs.\nOnScholars recommends keeping OSR-style records anyway: a student who later moves to a credit-granting school needs them.","confirm":"Which OSR rules apply to your school type, confirmed with your legal counsel.","refs":[{"ref":"ipc-collect"}],"owner":"OnScholars"},{"id":"osr-register-entry","label":"app","screens":["osr.register"],"title":"Adding a student file","text":"Enter the student's legal name and OEN (Ontario Education Number) exactly as they appear on official documents. Names and OENs are stored separately and only Editors can see them.\nRecord each part of the OSR as it arrives, then check the gaps list.","refs":[],"owner":"OnScholars"},{"id":"osr-paper-digital","label":"req","screens":["osr.register","osr.inventory","files"],"schoolTypes":["credit"],"title":"Paper and digital copies","text":"The OSR may be kept electronically if a clear, legible copy can be printed. Report cards and the transcript may be produced electronically, but a hard copy must be filed in the OSR folder.\nSo in OnRecord, a digital copy never replaces the paper status: track both.","refs":[{"ref":"osr","at":"Section 1; sections 3.2 and 3.3"}],"owner":"OnScholars"},{"id":"osr-reconcile","label":"app","screens":["osr.inventory","files"],"title":"When the folder and OnRecord disagree","text":"A mismatch means the paper folder, the digital folder and OnRecord do not show the same thing. Open the physical folder first and see what is really there.\nThen update OnRecord, or file the missing document, and write the reason in the note. Never change a status just to clear the warning.","refs":[],"owner":"OnScholars"},{"id":"osr-custody","label":"rec","screens":["osr.inventory"],"title":"Keeping track of the paper folders","text":"Keep OSR folders in a locked cabinet in the office. When a folder leaves the cabinet, record who took it and when, and record its return the same day.\nRecord each folder's filing location in OnRecord so anyone authorized can find it in under a minute.","refs":[],"owner":"OnScholars"},{"id":"osr-access","label":"req","screens":["osr","school.people","activity"],"schoolTypes":["credit"],"title":"Who may see an OSR","text":"The OSR Guideline limits who may see a student's OSR and sets the rights of students and parents of minor students to review it.\nOnRecord limits access by role. To change someone's access, ask the principal; every change is written to the activity log.","refs":[{"ref":"osr","at":"Section 4"}],"owner":"OnScholars"},{"id":"privacy-law","label":"rec","screens":["school.security","school.people","osr.register"],"title":"Which privacy law applies","text":"The Information and Privacy Commissioner of Ontario says private schools are not subject to MFIPPA or FIPPA, the laws that cover school boards. Some private schools are covered by the federal PIPEDA.\nWhatever applies to your school, OnScholars recommends fair information practices: collect only what you need, explain why, keep it secure, and dispose of it on schedule.","confirm":"Which privacy law applies to your school, confirmed with your legal counsel.","refs":[{"ref":"ipc-leg"},{"ref":"pipeda"}],"owner":"OnScholars"},{"id":"transfer","label":"req","screens":["osr.workflows"],"schoolTypes":["credit"],"title":"Transferring an OSR","text":"The steps depend on where the student is going. The OSR Guideline has separate forms: Appendix G (notification of transfer within Ontario), Appendix H (request from certain other-board, provincial, demonstration, federal or First Nation schools) and Appendix I (request from a private school or a First Nation school not listed in section 6.1).\nAn original OSR may not be transferred outside Ontario. The principal approves each transfer. Record when it was sent and when the receiving school confirmed receipt.","refs":[{"ref":"osr","at":"Section 6; appendices G, H and I"}],"owner":"OnScholars"},{"id":"retirement","label":"req","screens":["osr.workflows"],"schoolTypes":["credit"],"title":"When a student retires","text":"A student retires from school when they leave without transferring to another school. The OSR Guideline sets what happens to the record, and the retention clock starts at retirement.","refs":[{"ref":"osr","at":"Section 7"}],"owner":"OnScholars"},{"id":"retention","label":"req","screens":["osr.workflows","school.rules"],"schoolTypes":["credit"],"title":"Retention and disposal","text":"Report cards, the documentation file and other designated information are kept for five years after a student retires. The OSR folder, the OST and the office index card are kept for fifty-five years.\nA due date in OnRecord does not authorize disposal by itself. The principal approves each disposal, it follows your school's approved retention schedule, and it is recorded.","refs":[{"ref":"osr","at":"Section 8"}],"owner":"OnScholars"},{"id":"retention-schedule","label":"school","screens":["osr.workflows","school.rules","guide.policies"],"title":"Your school's retention schedule","text":"Your school's own retention schedule and disposal procedure belong in the Policy library, approved by the school's policy owner. Its periods may be longer than the OSR Guideline's minimums, never shorter.","refs":[{"ref":"osr","at":"Section 8"}],"owner":"School"},{"id":"correction","label":"req","screens":["osr.register","students"],"schoolTypes":["credit"],"title":"Correcting a record or a name","text":"The OSR Guideline sets how information is corrected or removed, and how a change of surname is handled. A correction is never made silently.\nIn OnRecord, record the reason and who approved it. The earlier value stays in the activity log.","refs":[{"ref":"osr","at":"Sections 9 and 10"}],"owner":"OnScholars"},{"id":"report-card-forms","label":"req","screens":["print","school.print"],"title":"Report card forms and school years","text":"The Ministry publishes report card templates for each grade band and updates them by school year. For example, the secondary card dated 2026/09 (form 83-0470E) adds a line for the financial literacy graduation requirement.\nIf your school uses the provincial report card, use the template for the current school year and do not modify it. Check the form number and date at the foot of the form before printing.","confirm":"Which report card your school uses, since the provincial templates are written for school boards.","refs":[{"ref":"rct"},{"ref":"gs"}],"owner":"OnScholars"},{"id":"ost","label":"req","screens":["print","students"],"schoolTypes":["credit"],"title":"The Ontario Student Transcript","text":"The OST is completed as the OST manual sets out. It may be kept electronically, but a hard copy is filed in the OSR folder.\nPrint onto the official form, check every entry against the student's results, then sign and file as your procedure requires.","refs":[{"ref":"ost"},{"ref":"osr","at":"Section 3.3"}],"owner":"OnScholars"},{"id":"print-handling","label":"app","screens":["print","school.print"],"title":"Printing confidential records","text":"Preview first. On a new printer, print the alignment test on plain paper, hold it over a blank form, and adjust the calibration before using official forms.\nCollect printouts straight away, and never leave student records on a shared printer.","refs":[],"owner":"OnScholars"},{"id":"data-entry","label":"app","screens":["students","osr.register"],"title":"Drafts, review and approval","text":"Enter results as a draft, have them checked, then approve and issue. If something was issued with a mistake, correct it with a reason and reprint; the activity log keeps the earlier version.\nChanging a final mark or a credit decision needs the principal's approval.","refs":[],"owner":"OnScholars"},{"id":"marks-basis","label":"req","screens":["students"],"schoolTypes":["credit"],"title":"Where marks come from","text":"Growing Success sets how achievement is assessed, evaluated and reported. Grades are based on evidence of learning: observations, conversations and student products.\nKeep final evaluations, marking schemes and samples of student work for each credit course.","refs":[{"ref":"gs"},{"ref":"k12"}],"owner":"OnScholars"},{"id":"files-folders","label":"app","screens":["files"],"title":"Local record folders","text":"Choose the folder on school storage where records live, then press Create annual folders. Each folder has its own short guide.\nRun Check folders against OnRecord regularly, fix the findings, and save the QA report. Never keep copies on a personal device.","refs":[],"owner":"OnScholars"},{"id":"scanning","label":"rec","screens":["files","osr.register"],"title":"Scanning paper documents","text":"A scan is a copy. It does not make a document official, and it does not show that a document is authentic.\nScan at a readable resolution, compare every page with the original, and file the original as your school's scanning procedure says. When OnRecord adds text reading (OCR) from scans, its suggestions will always need a person to compare them with the original.","confirm":"Your school's approved scanning procedure, from its policy owner.","refs":[{"ref":"osr","at":"Sections 1 and 5"}],"owner":"OnScholars"},{"id":"audit","label":"app","screens":["activity"],"title":"What an activity entry means","text":"Each entry records who changed what, and when. Entries cannot be edited or deleted, and OnRecord can check that none has been altered.\nIf an entry looks wrong, tell the principal; do not try to undo it by hand.","refs":[],"owner":"OnScholars"},{"id":"roles","label":"app","screens":["school.people","school.security"],"title":"Roles and access","text":"Give each person the lowest role they need: Viewer to read, Contributor to update records, Editor to approve and manage. Access is limited because student records are confidential.\nRemove a leaver's account on their last day. Every change is written to the activity log.","refs":[],"owner":"OnScholars"},{"id":"school-type","label":"app","screens":["school.profile"],"title":"Set your school type","text":"Choose your school type in School identity. OnRecord uses it to show the guidance that applies to you: some Ministry requirements apply to schools that grant OSSD credits, and only recommendations to others.\nUntil it is set, every page shows all guidance.","refs":[],"owner":"OnScholars"},{"id":"profile-ids","label":"app","screens":["school.profile","school.onsis"],"title":"School number and OnSIS","text":"The Ministry issues the school number (BSID) after your school's notice of intention is accepted. Enter it exactly as issued.\nFor OnSIS submissions, use the Ministry's current specifications from the OnSIS help desk; OnRecord shows what is still missing.","refs":[{"ref":"noi"},{"ref":"onsis"}],"owner":"OnScholars"},{"id":"brand","label":"app","screens":["school.brand"],"title":"Look and branding","text":"Your logo and colours appear on screen and on printed reports. They never appear on Ministry forms, which are printed as issued.","refs":[],"owner":"OnScholars"},{"id":"rules-school","label":"school","screens":["school.rules","setup"],"title":"Rules are your school's decisions","text":"Retention periods, reply times and approval rules here are your school's policy. The principal sets them, and every change is logged.\nWhere a rule follows a Ministry document, it may be stricter, never looser.","refs":[],"owner":"School"},{"id":"backup","label":"app","screens":["school.system"],"title":"Backups","text":"Keep two encrypted copies on school-controlled storage, never on a personal device. Test a restore once a term so you know it works.\nOn the school server, the nightly backup runs automatically; your IT provider checks that its second copy arrives.","refs":[],"owner":"OnScholars"},{"id":"setup","label":"app","screens":["setup"],"title":"Setup","text":"Setup changes apply to everyone at the school and are written to the activity log. Only the principal or CEO (Editor) can change them.","refs":[],"owner":"OnScholars"},{"id":"policies","label":"school","screens":["guide.policies"],"title":"Your school's policies","text":"Policies in the library belong to your school and are approved by its policy owner. OnScholars templates are starting points only: adapt them, set the version, approver and review date, then mark them Approved.\nRecord each staff acknowledgement.","refs":[],"owner":"School"},{"id":"duty-to-report","label":"req","screens":["guide.policies","school.people"],"title":"The duty to report","text":"Anyone who has reasonable grounds to suspect that a child may be in need of protection must report it directly to a children's aid society. The duty cannot be passed to someone else.","refs":[{"ref":"cyfsa"}],"owner":"OnScholars"},{"id":"school-lists","label":"app","screens":["school.lists","students"],"title":"Set each list once","text":"Lists save typing and stop spelling mistakes. Add your courses, terms and policy categories here, and your staff in People and roles.\nForms then suggest these choices as you type. You can still type something new. Changing a list never rewrites a record that is already saved.","refs":[],"owner":"OnScholars"},{"id":"today-reading","label":"app","screens":["today"],"title":"How Today works","text":"Today gathers what needs you: urgent items, Ministry dates coming up, student files waiting on documents, and the controls your role owns. Each item opens the page where you finish it.\nIt only counts what your team has recorded in OnRecord. Use Search (Ctrl K) to reach any page, student, course or policy.","refs":[],"owner":"OnScholars"}]};
 var GUIDANCE_BUILTIN=GUIDANCE; /* what this OnRecord version ships with; on the school server an approved pack replaces it */
 var SCREENS=['today','dashboard','controls','osr.register','osr.inventory','osr.workflows','print','files','students','pack','activity',
@@ -1826,7 +1791,6 @@ function guidancePanel(){
   d.addEventListener('toggle',function(){lsSet(key,d.open?'1':'0');});
   return d;
 }
-/* Put the panel right under the page title (and its intro line) so readers know which page it is for */
 function gdPlace(view){
   var gp=guidancePanel();if(!gp||!view)return view;
   var hd=null;for(var i=0;i<view.children.length;i++){if(view.children[i].tagName==='H2'){hd=view.children[i];break;}}
@@ -1834,10 +1798,6 @@ function gdPlace(view){
   var after=hd;var nx=hd.nextElementSibling;if(nx&&nx.classList.contains('note'))after=nx;
   view.insertBefore(gp,after.nextSibling);return view;
 }
-/* ---- Guidance packs (school server only) ----
-   Precedent: ccSystem's restore card (choose a file, the runtime checks it, the person confirms). The server checks the
-   OnScholars signature and the Editor level; the browser only shows what changes and asks the principal to decide. */
-/* The server's messages for packs are written for the principal (for example a signature that does not match), so show them */
 function gdErr(e){return (e&&e.message)||errText(e);}
 function gdLoadActive(){
   if(!window.OR_LOCAL||!OR_LOCAL.guidance)return;
@@ -1906,7 +1866,6 @@ function gdRefsView(){
     h('div',{class:'toolbar noprint',style:'margin-top:14px'},h('button',{type:'button',class:'btn alt small',onclick:function(){window.print();}},'Print or save as PDF')),
     h('div',{class:'note',style:'margin-top:10px'},'Guidance last reviewed by OnScholars '+gdDate(GUIDANCE.released)+'.'));
 }
-/* What's new: dated, plain language, no version numbers (dates are what staff understand) */
 var WHATS_NEW=[
   {date:'2026-12-07',items:[
     {t:'Comment review queue',p:['On the Report cards page, a new Comment review queue shows every comment draft waiting for a teacher. Read the comment beside the mark and skills, edit it, and release it. Safety checks stop empty comments, placeholders, long numbers, email addresses and the name of another student. Draft all from ticks writes first drafts for the whole list but never releases one. The audit log records that a comment was reviewed, never its words.']},
@@ -2079,7 +2038,6 @@ function viewGuide(){
   return h('div',{class:'grid'},h('h2',{class:'noprint'},'Guide and policies'),h('div',{class:'note noprint'},'Everything your team needs in one place: our notice, how-to guides, security, best practices, your school’s policies and the official sources.'),nav,body);
 }
 
-/* ---- Activity ---- */
 function viewActivity(){
   return h('div',{class:'grid'},h('h2',null,'Activity history'),
     h('div',{class:'note'},'The latest 100 changes. Each entry records who, when and what.'),
@@ -2088,7 +2046,6 @@ function viewActivity(){
     })):h('div',{class:'card empty'},'No activity yet. Changes to statuses, evidence, students and setup appear here.'));
 }
 
-/* ---- Setup ---- */
 function viewSetup(){
   var c=Object.assign({},cfg(),state.draft.cfg||{});var dis=!state.canEdit;
   function setf(k){return function(v){state.draft.cfg=Object.assign({},state.draft.cfg,(function(){var o={};o[k]=v;return o;})());};}
@@ -2112,15 +2069,9 @@ function viewSetup(){
         h('div',null,h('button',{type:'button',class:'btn',disabled:dis||!canWriteNow(),onclick:saveCfg},'Save setup')))));
 }
 
-/* ---------- OSR module (per-school) ----------
-   Precedent: students/<id> + saveStudent + config/settings (db path -> Share level).
-   Invariant: confidentiality comes from db path rules, not from the UI. Identity lives at
-   osrid/<id> (Editors only); status lives at osr/<id> (all viewers). Role picker is cosmetic.
-   Noise dropped: anonymous-ID rule and PII-rejecting import (they belong to the Students tab). */
 var OSR_STATUSES=['Applicant','Documents pending','Admitted','Active','Transferring','Retired','Disposed'];
 var OSR_COMPS=[['cic','Office Index Card','01 Office Index Card'],['rc','Report cards','02 Report Cards'],['ost','Ontario Student Transcript','03 Ontario Student Transcript'],['doc','Documentation file (proof of age, name changes, custody)','04 Documentation File'],['sped','IEP / IPRC (if applicable)','05 Special Education'],['add','Additional information (PLAR, correspondence)','06 Additional Information'],['reg','Admission and registration form','07 Admission and Registration']];
 var PAPER=['Awaiting original','To print','In folder','Checked out','No paper copy needed','Mailed to new school','Copy mailed, original kept'];var DIGI=['Missing','In review','Filed','Verified','N/A'];
-/* records saved before 1.9.2 use the older words; they are read as the new ones and saved as the new ones the next time they change */
 var PAPER_OLD={'Missing':'Awaiting original','Received':'In folder','Verified':'In folder','N/A':'No paper copy needed'};var DIGI_OLD={'None':'Missing','Uploaded':'Filed'};
 var GRADES=['JK','SK','1','2','3','4','5','6','7','8','9','10','11','12'];
 var DRIVE='Google Drive';
@@ -2144,7 +2095,6 @@ function addYears(d,n){var x=new Date(d+'T00:00:00');x.setFullYear(x.getFullYear
 function getRoles(){var rs=(school().roles||[]).map(function(r){return r.name;});return rs.length?rs:ROLES;}
 function folderIdFrom(v){v=String(v||'').trim();var m=/folders\/([A-Za-z0-9_-]+)/.exec(v)||/^([A-Za-z0-9_-]{15,})$/.exec(v);return m?m[1]:'';}
 
-/* gates (Pack 9.3): what must be true before a status */
 function gaps(id,target){
   var r=rec(id),m=[];
   function recv(k){var c=comp(r,k);if(c.paper==='Awaiting original'&&c.digital==='Missing')m.push(compLabel(k)+' not received');}
@@ -2182,8 +2132,6 @@ function moveStatus(id,target,override,reason){
   if(target==='Retired'&&!rec(id).retiredDate)patch.retiredDate=todayStr();
   setOsr(id,patch,'Status '+(rec(id).status||'-')+' to '+target+(m.length?' (override: '+(reason||'').trim()+')':''));
 }
-/* Add a student. Identity (names, OEN, date of birth) goes only to osrid/, which the server limits to Editors;
-   the OSR record (status, grade, parts received) goes to osr/ under an anonymous id. Same split as before. */
 var NS_STATUSES=['Applicant','Documents pending','Admitted','Active'];
 function openAddStudent(){state.osrView='add';state.osrOpen=null;state.draft.ns=null;go({tab:'osr'});setTimeout(function(){var e=document.getElementById('ns-first');if(e)e.focus();},0);}
 function nsSuggestStatus(d){var got=Object.keys(d.parts||{}).filter(function(k){return d.parts[k];});
@@ -2264,7 +2212,6 @@ function saveIdentity(id){
   state.db.doc('osrid/'+id).set(Object.assign({},cur,{legal:legal,oen:oen,first:first,second:second,last:last,dob:dob,gender:gender,updatedAt:isoNow()})).then(function(){state.draft['id-'+id]=null;logAudit('osr',osrRef(id),'Identity updated');return setOsr(id,{hasOen:true});}).then(function(){toast('Identity saved.');}).catch(function(e){toast(errText(e));});
 }
 
-/* subscriptions */
 function osrSubscribe(db){
   sub(db.collection('osr'),function(s){var m={};s.docs.forEach(function(d){m[d.id]=d.data();});state.osr=m;});
   sub(db.doc('config/school'),function(s){state.school=s.exists?s.data():null;applyIdle();});
@@ -2287,7 +2234,6 @@ function osrSubscribe(db){
   unsubs.push(db.doc('vault/snapshot').onSnapshot(function(s){state.vw.snap=s.exists?s.data():null;queueRender();},function(){state.vw.snap=null;}));
 }
 
-/* Drive link (viewer's own Google Drive connector) */
 function mcpCall(tool,input){
   return orc().use('mcp').then(function(m){if(!m)throw {code:'capability_disabled',message:'The Drive link is not available in this view.'};return m.callTool(DRIVE,tool,input);});
 }
@@ -2350,7 +2296,6 @@ function uploadFile(id,k,file){
   }).then(function(){driveDone('Uploaded to '+compLabel(k)+'.');}).catch(driveFail);
 }
 
-/* output helpers */
 function copyOut(text){
   function done(){toast('Copied. Paste it into a document or sheet.');}
   function fb(){var t=h('textarea',{style:'position:fixed;left:-999px'});t.value=text;document.body.append(t);t.select();try{document.execCommand('copy');done();}catch(e){toast('Copy is blocked here. Select the table and copy it.');}t.remove();}
@@ -2373,7 +2318,6 @@ function inventoryTSV(ids){
   return [head].concat(rows).map(function(x){return x.join('\t');}).join('\n');
 }
 
-/* views */
 function viewOsr(){
   var ids=Object.keys(state.osr);var act=ids.filter(function(i){return state.osr[i].status==='Active';}).length;
   var pc=0,dc=0,tot=0;ids.forEach(function(i){var r=state.osr[i];OSR_COMPS.forEach(function(c){var x=comp(r,c[0]);if(isNA(x))return;tot++;if(paperOK(r,c[0]))pc++;if(digiOK(r,c[0]))dc++;});});
@@ -2403,8 +2347,6 @@ function osrRegister(){
 }
 function sel(id,opts,val,onchange,dis){return h('select',{id:id,disabled:dis?true:null,onchange:function(e){onchange(e.target.value);}},opts.map(function(o){var e=h('option',{value:o},o);if(o===val)e.selected=true;return e;}));}
 function cinp(id,label,val,type,onchange,dis){return h('label',{for:id},label,h('input',{id:id,type:type||'text',value:val==null?'':val,disabled:dis?true:null,onchange:function(e){onchange(e.target.value);}}));}
-/* Next step cards, quick notes, snooze, exceptions and the Last step pop-up (plan sections 6 and 7).
-   Steps are worked out from the record each time, so they cannot drift from what is on file. */
 var EXC_KINDS=['Identity in doubt','Unreadable or pages missing','Possible duplicate','Wrong student or category','Paper and digital disagree','File changed or deleted by hand','Name breaks the pattern','Template out of date','Approval or consent outstanding','Folder overdue','Transfer evidence missing','Retention review due'];
 function openExc(r){return (r.exceptions||[]).filter(function(x){return !x.resolved;});}
 function studentSteps(id){
@@ -2540,10 +2482,6 @@ function bulk(ids,patchFn,msg){
   var chain=Promise.resolve();ids.forEach(function(id){chain=chain.then(function(){return setOsr(id,patchFn(id),null);});});
   chain.then(function(){logAudit('osr','bulk',msg+' ('+ids.length+' files)');toast(msg+': '+ids.length+' files updated.');});
 }
-/* Transfer a student's OSR (guideline s. 6; plan v1.0 procedure G and section 9).
-   The transfer lives on the OSR record as r.transfer. receivingSchool and transferDate are kept in step with it,
-   so the Transferring gate and the packet list keep working. Same shape as Final marks approval: work is saved
-   as it goes, and one named permission closes the gate. */
 var TR_DEST=[
   {k:'ontario',label:'A school in Ontario (board or other)',orig:true,head:'Send the original OSR to the receiving school',body:'The receiving school asks in writing (Appendix H from a board or specified school). We send the Notification of Student Transfer (Appendix G) and the original folder.',src:'OSR Guideline, section 6 and Appendices G and H'},
   {k:'private',label:'A private school in Ontario',orig:true,head:'Send the original after its written request and consent',body:'A private school asks in writing and accepts responsibility for the OSR (Appendix I). The parent, or the student if an adult, consents in writing. Then we send the Notification (Appendix G) and the original.',src:'OSR Guideline, section 6.2 and Appendices G and I'},
@@ -2565,7 +2503,6 @@ function trEvList(t){return TR_EV.filter(function(e){return e[2].indexOf(t.dest)
 function trEvLabel(e,t){return typeof e[1]==='function'?e[1](t.dest):e[1];}
 function canApproveTransfer(){return canWriteNow()&&(roleCan('approveTransfer')||roleCan('admin'));}
 function trOpenIds(){return Object.keys(state.osr||{}).filter(function(i){var t=state.osr[i].transfer;return t&&!t.closed;});}
-/* what is still missing before the principal is asked */
 function trMissing(r){
   var t=r.transfer,m=[];if(!t)return ['Start the transfer'];
   if(!t.dest)m.push('Choose where the student is going');
@@ -2623,7 +2560,6 @@ function trClose(id){
   trSave(id,{closed:{at:isoNow(),by:state.uid||'',note:note}},'Transfer closed: '+note,
     {status:'Retired',statusAt:todayStr(),retiredDate:t.date||todayStr(),retiredReason:'Transferred to '+t.school});
 }
-/* Transfer in (plan procedure F): we ask the previous school for the OSR on Appendix I, with consent attached. */
 var TRI_EV=[['request','Our request sent to the previous school (Appendix I)'],['consent','Signed consent attached (parent, or the student if an adult)'],['emails','Sent email saved in the student’s folder']];
 function addWorkdays(d,n){var x=new Date(d+'T00:00:00');while(n>0){x.setDate(x.getDate()+1);var w=x.getDay();if(w!==0&&w!==6)n--;}return x.getFullYear()+'-'+pad(x.getMonth()+1)+'-'+pad(x.getDate());}
 function triOpenIds(){return Object.keys(state.osr||{}).filter(function(i){var t=state.osr[i].transferIn;return t&&!t.arrived;});}
@@ -2744,13 +2680,8 @@ function osrWorkflows(){
       h('div',{style:'margin-top:8px'},h('button',{type:'button',class:'btn small',onclick:function(){state.osrView='retention';render();}},'Open Retention ('+retDue().length+' due)'))));
 }
 
-/* ---------- Control centre: school profile, branding, roles, security, rules ----------
-   Precedent: the existing config/school document + viewSchool (one doc, draft-then-save, role gates via roleCan).
-   Invariant: settings live in shared docs, edited as a draft and saved once; the UI reads them through one accessor.
-   Noise dropped: the old single-page layout and the three-field role grid. */
 var APP_VERSION='1.9.27';
 var SA=!!window.ONRECORD_STANDALONE;
-/* Demo edition only (1.9.26): a made-up school so a demo never needs real records. Every name, number and mark is invented. */
 function demoSeed(db){
   return db.doc('config/demo').get().then(function(sn){
     if(sn&&sn.exists)return;
@@ -2786,13 +2717,11 @@ var PRESETS={'Principal':allPerms(),
   'Teacher':pset(['viewStatus','viewAcademic','editAcademic']),
   'Auditor (read only)':pset(['viewStatus','viewAcademic','print'])};
 
-/* branding */
 var BRAND_DEF={primary:'#1B1F4A',accent:'#E4002B',font:'sourcesans',titleFont:'sourceserif',size:'normal',mode:'auto',logo:'',tagline:'',style:'glass',plate:'auto',ink:'',btn:'',btnStyle:'solid',btnShape:'round'};
 var FONTS={sourcesans:['Source Sans 3 (warm and clear)',"'Source Sans 3',Arial,sans-serif"],sourceserif:['Source Serif 4 (classic serif)',"'Source Serif 4',Georgia,serif"],atkinson:['Atkinson Hyperlegible (easiest to read)',"'Atkinson Hyperlegible',Verdana,sans-serif"],arial:['Arial','Arial,Helvetica,sans-serif'],georgia:['Georgia (serif)','Georgia,"Times New Roman",serif'],verdana:['Verdana (wide, easy to read)','Verdana,Geneva,sans-serif'],trebuchet:['Trebuchet (friendly)','"Trebuchet MS",Tahoma,sans-serif'],system:['System font','system-ui,-apple-system,"Segoe UI",Roboto,sans-serif']};
 var SIZES={compact:'14px',normal:'15px',large:'16.5px'};
 state.brand=null;state.forms=null;state.acad={};state.cc={sec:'profile',sel:null,lu:null};state.bg=null;state.bgNote='';
 var STYLES=[['glass','Calm glass','Frosted, see-through panels over a soft wash of your colours. Light and modern.'],['classic','Clean flat','Plain, solid panels with no transparency. Simple, and the fastest on older computers.'],['school','Classic school','Warm paper, ruled panels, small-capital headings and a band in your main colour across the top.']];
-/* A school saved before title typefaces existed keeps one typeface for everything */
 function brand(){var s=state.brand||{};var b=Object.assign({},BRAND_DEF,s);if(state.brand&&s.titleFont===undefined)b.titleFont='same';if(s.font&&!FONTS[s.font])b.font=BRAND_DEF.font;return b;}
 function hexOk(v){return /^#[0-9a-fA-F]{6}$/.test(String(v||''));}
 function rgb(hx){return [parseInt(hx.slice(1,3),16),parseInt(hx.slice(3,5),16),parseInt(hx.slice(5,7),16)];}
@@ -2829,7 +2758,6 @@ function applyBrand(){
 }
 function curLogo(){return brand().logo||LOGO;}
 function trimBox(img){
-  /* find the content box: ignore fully transparent and near-white margins, keep a 2% border */
   try{var w=img.naturalWidth||img.width,h=img.naturalHeight||img.height,k=Math.min(1,800/Math.max(w,h)),cw=Math.max(1,Math.round(w*k)),ch=Math.max(1,Math.round(h*k));
     var c=document.createElement('canvas');c.width=cw;c.height=ch;var g=c.getContext('2d');g.drawImage(img,0,0,cw,ch);var d=g.getImageData(0,0,cw,ch).data,x0=cw,y0=ch,x1=-1,y1=-1;
     for(var y=0;y<ch;y++)for(var x=0;x<cw;x++){var i=(y*cw+x)*4;if(d[i+3]>24&&!(d[i]>242&&d[i+1]>242&&d[i+2]>242)){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;}}
@@ -2839,7 +2767,6 @@ function trimBox(img){
   }catch(e){return {x:0,y:0,w:img.width,h:img.height};}
 }
 function tabIcon(){
-  /* browser-tab icon: the school's logo if one is uploaded (left square of a wide logo), else the OnScholars shield */
   var l=document.getElementById('fav');if(!l)return;
   if(!window._favDef)window._favDef=l.getAttribute('href');
   var src=brand().logo;if(!src){l.setAttribute('href',window._favDef);return;}
@@ -2865,7 +2792,6 @@ function processLogo(file){
     img.src=url;});
 }
 
-/* device-local settings (printer calibration, blank-paper picture) */
 function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
 function lsSet(k,v){try{localStorage.setItem(k,v);return true;}catch(e){return false;}}
 function cal(){var c={dx:0,dy:0,sx:100,sy:100};try{Object.assign(c,JSON.parse(lsGet('occ-cal')||'{}'));}catch(e){}return c;}
@@ -2880,7 +2806,6 @@ function readBg(file){
     img.onerror=function(){URL.revokeObjectURL(url);no(new Error('That picture could not be read.'));};img.src=url;});
 }
 
-/* ---------- School settings views ---------- */
 var CC_SECS=[['profile','School profile'],['brand','Look and branding'],['people','People and roles'],['lists','Lists'],['security','Security and authority'],['rules','Rules and behaviour'],['print','Printing and forms'],['onsis','OnSIS setup'],['system','System and backup']];
 function ccDirty(){return !!(state.draft.school||state.draft.brand||state.draft.forms);}
 function refreshDirty(){var e=document.querySelector('.savebar .dirty');if(e){e.textContent=state.draft.school?'Unsaved changes':'All changes saved';e.className='dirty pill'+(state.draft.school?' warn':'');}}
@@ -2939,9 +2864,6 @@ function swatchRow(label,list,val,onpick,dis,autoLabel){
   list.forEach(function(c){row.appendChild(h('button',{type:'button',title:c[1]+' '+c[0],'aria-label':c[1],'aria-pressed':(val||'').toLowerCase()===c[0].toLowerCase()?'true':'false',disabled:dis?true:null,style:'background:'+c[0],onclick:function(){onpick(c[0]);}}));});
   return row;
 }
-/* Import a brand file. Precedent: the Choose logo file handler and the draft-then-Save flow in ccBrand.
-   Invariant: every change goes through the draft (state.draft.brand) and nothing is stored until Save, so an import can be checked and discarded.
-   Noise dropped: reading the human Brand sheet .txt (fragile); the school name (it belongs to the school profile). */
 function brandClean(o){var ok={},bad=[],hex=['primary','accent','ink','btn'],en={size:['compact','normal','large'],mode:['auto','light','dark'],style:['glass','classic','school'],plate:['auto','clear','plate'],btnStyle:['solid','soft','outline','gradient'],btnShape:['round','pill','square']};
   if(!o||typeof o!=='object'||Array.isArray(o))return {ok:ok,bad:['The file is not a brand file.']};
   Object.keys(o).forEach(function(k){var v=o[k];if(k.charAt(0)==='_'||k==='schoolName')return;
@@ -3196,10 +3118,6 @@ function ccSystem(b,dis){
   return h('div',{class:'grid'},out);
 }
 
-/* ---------- Academic record, OST layout, calibration and printing ----------
-   Precedent: the OSR module (anonymous id doc + gated actions) and printNow/@media print.
-   Invariant: output is produced only from validated stored data, after a gate list passes, and every print is logged by reference.
-   Noise dropped: Drive and folder logic; the OSR status machine. */
 var OST_FIELDS=[['oen','OEN','123456789'],['last','Last name','SAMPLE'],['first','Given names','Student Name'],['dob','Date of birth','2008/05/14'],['gender','Gender','F'],
   ['school','School name','Sample Online School'],['bsid','School number','123456'],['addr','School address','1 Example St, Mississauga ON'],
   ['hours','Community involvement hours','40'],['lit','Literacy requirement','Successful'],['fin','Financial literacy','Met'],
@@ -3222,10 +3140,8 @@ function formsDraft(){return state.draft.forms||ostLayout();}
 function setFormsDraft(L){state.draft.forms=L;}
 var PAGES={Letter:[215.9,279.4],Legal:[215.9,355.6],A4:[210,297]};
 
-/* academic record */
 function acadOf(id){var a=state.acad[id]||{};return {courses:a.courses||[],pending:a.pending||[],hours:a.hours===undefined?'':a.hours,literacy:a.literacy||'',finLit:a.finLit||'',issued:a.issued||[],notes:a.notes||''};}
 function canEditAcad(){return canWriteNow()&&roleCan('editAcademic');}
-/* Final marks wait here until a principal approves them. Roles saved before this permission existed keep working: the principal's role has Manage school setup, which also allows approving. */
 function canApproveMarks(){return canWriteNow()&&(roleCan('approveMarks')||roleCan('admin'));}
 function pendingGroups(){var g={};Object.keys(state.acad||{}).forEach(function(id){((state.acad[id]||{}).pending||[]).forEach(function(c){var k=c.code+'|'+c.date;(g[k]=g[k]||{code:c.code,date:c.date,grade:c.grade,title:c.title,items:[]}).items.push({id:id,c:c});});});return Object.keys(g).sort().map(function(k){return g[k];});}
 function pendingCount(){return pendingGroups().reduce(function(n,g){return n+g.items.length;},0);}
@@ -3286,8 +3202,6 @@ function acadCard(id){
     h('div',null,h('button',{type:'button',class:'btn alt small',onclick:function(){state.printSel=id;go({tab:'print'});}},'Open in Print centre')));
 }
 
-/* Final marks for a whole class. Each mark goes through parseCourse into the student's own acad/ record,
-   exactly as if it were entered in that student's file: one entry per course and month, logged per student. */
 function gradeFromCode(code){var m=/^[A-Z]{3}([1-4])/.exec(String(code||'').toUpperCase());return m?String(Number(m[1])+8):'';}
 function thisMonth(){return todayIso().slice(0,7);}
 function osrMarks(){
@@ -3374,7 +3288,6 @@ function rejectGroup(g){
   Promise.all(g.items.map(function(x){var a=acadOf(x.id);return saveAcad(x.id,{pending:a.pending.filter(function(k){return !(k.code===x.c.code&&k.date===x.c.date);})},'Final mark sent back: '+x.c.code);})).then(function(){toast('Marks sent back.');render();});
 }
 
-/* OST data and gates */
 function fmtDateOst(ym,fmt){var m=/^(\d{4})-(\d{2})/.exec(ym||'');if(!m)return ym||'';var mn=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][Number(m[2])-1];
   return fmt==='YYYY-MM'?m[1]+'-'+m[2]:fmt==='Mon YYYY'?mn+' '+m[1]:m[1]+'/'+m[2];}
 function nameParts(x){x=x||{};if(x.first&&x.last)return {first:[x.first,x.second].filter(Boolean).join(' '),last:x.last};var t=String(x.legal||'').trim().split(/\s+/);if(t.length<2)return {first:'',last:t[0]||''};return {first:t.slice(0,-1).join(' '),last:t[t.length-1]};}
@@ -3399,7 +3312,6 @@ function ostGaps(id){
   return {block:b,warn:w};
 }
 
-/* sheet builder: screen (percent/cqw) or print (mm/pt) */
 function ostSheet(L,data,o){
   o=o||{};var scr=!!o.screen,c=cal();
   var X=function(mm){return scr?(mm/L.page.w*100)+'%':mm+'mm';},Y=function(mm){return scr?(mm/L.page.h*100)+'%':mm+'mm';};
@@ -3431,7 +3343,6 @@ function sampleData(L){
   var d={courses:cs,v:{}};OST_FIELDS.forEach(function(f){d.v[f[2]?f[0]:f[0]]=f[2];});var t=totals(cs);d.v.comp=t.comp.toFixed(1);d.v.tot=t.tot.toFixed(1);d.L=L;return d;
 }
 
-/* printing */
 function runPrint(pages,L){
   var host=document.getElementById('ost-print');if(!host){host=h('div',{id:'ost-print'});document.body.append(host);}
   host.replaceChildren.apply(host,pages);
@@ -3461,11 +3372,6 @@ function printTest(kind){
   if(runPrint(pages,L))lsSet('occ-tested',isoNow());
 }
 
-/* ---------- Report cards on the Ministry's own PDF ----------
-   Precedent: ostLayout/printOst fill the school's official sheet at fixed positions, and ibPdf writes a PDF by hand.
-   Invariant: the Ministry page is kept exactly as published (src/forms/*.pdf, made by tools/rc_prepare.py). OnRecord only adds one last layer
-   of text by appending a normal PDF update that replaces each page's empty placeholder, so the card is the Ministry card plus the school's data.
-   Noise dropped: redrawing the layout (it would drift), and the Ministry's form fields (they print as stray boxes). */
 var RC_WH=[278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584,761,556,556,222,556,333,1000,556,556,333,1000,667,333,1000,556,611,556,556,222,222,333,333,350,556,1000,333,1000,500,333,944,556,500,667,278,333,556,556,556,556,260,556,333,737,370,556,584,333,737,333,400,584,333,333,333,556,537,278,333,333,365,556,834,834,834,611,667,667,667,667,667,667,1000,722,667,667,667,667,278,278,278,278,722,722,778,778,778,778,778,584,778,722,722,722,722,667,667,611,556,556,556,556,556,556,889,500,556,556,556,556,278,278,278,278,556,556,556,556,556,556,556,584,611,556,556,556,556,500,556,500],RC_WB=[278,333,474,556,556,889,722,238,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,333,333,584,584,584,611,975,722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611,333,278,333,584,556,333,556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500,389,280,389,584,761,556,611,278,556,500,1000,556,556,333,1000,667,333,1000,611,611,611,611,278,278,500,500,350,556,1000,333,1000,556,333,944,611,500,667,278,333,556,556,556,556,280,556,333,737,370,556,584,333,737,333,400,584,333,333,333,611,556,278,333,333,365,556,834,834,834,611,722,722,722,722,722,722,1000,722,667,667,667,667,278,278,278,278,722,722,778,778,778,778,778,584,778,722,722,722,722,667,667,611,556,556,556,556,556,556,889,556,556,556,556,556,278,278,278,278,611,611,611,611,611,611,611,584,611,611,611,611,611,556,611,556];
 var RC_TPL=[
   {id:'rc-hs-ns',file:'forms/rc-hs-ns-0472.pdf',name:'Provincial Report Card, Grades 9–12, non-semestered (83-0472E)',kind:'hs',rows:3,step:78,y1:[233.9,177.8],n:[4,5],pg:[[792,612,38],[792,612,42],[612,792,49],[612,792,55]]},
@@ -3475,14 +3381,12 @@ function rcEnc(s){var M={0x2019:0x92,0x2018:0x91,0x201c:0x93,0x201d:0x94,0x2013:
   String(s==null?'':s).normalize('NFC').split('').forEach(function(ch){var c=ch.charCodeAt(0);if(c<256&&(c>=32))o+=ch;else if(M[c])o+=String.fromCharCode(M[c]);else{var b=ch.normalize('NFD').charAt(0);o+=(b.charCodeAt(0)>=32&&b.charCodeAt(0)<127)?b:'?';}});return o;}
 function rcW(s,sz,bold){var t=bold?RC_WB:RC_WH,w=0;for(var i=0;i<s.length;i++){var c=s.charCodeAt(i)-32;w+=(t[c]===undefined?556:t[c]);}return w*sz/1000;}
 function rcEsc(s){var o='';for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c===40||c===92||c===41)o+='\\'+s[i];else if(c<32||c>126)o+='\\'+('00'+c.toString(8)).slice(-3);else o+=s[i];}return o;}
-/* one piece of text. x is from the left edge, base is the baseline measured down from the top, as in the Ministry measurements. */
 function rcTxt(L,H,x,base,s,sz,o){o=o||{};s=rcEnc(s);if(!s)return;var bold=!!o.b,w=rcW(s,sz,bold);
   if(o.max&&w>o.max){sz=Math.max(5,sz*o.max/w);w=rcW(s,sz,bold);}
   if(o.al==='c')x=x-w/2;else if(o.al==='r')x=x-w;
   L.push('BT /'+(bold?'OvB':'OvH')+' '+sz.toFixed(2)+' Tf 1 0 0 1 '+x.toFixed(2)+' '+(H-base).toFixed(2)+' Tm ('+rcEsc(s)+') Tj ET');}
 function rcWrap(s,sz,max,bold){var out=[];String(s==null?'':s).split(/\r?\n/).forEach(function(par){var cur='';par.split(/\s+/).forEach(function(w){if(!w)return;var t=cur?cur+' '+w:w;if(rcW(rcEnc(t),sz,bold)<=max)cur=t;else{if(cur)out.push(cur);cur=w;}});out.push(cur);});return out;}
 function rcLatin(u){var s='',i;for(i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return s;}
-/* append an update: layers is {objectNumber: content} for the empty placeholders */
 function rcAppend(buf,layers){
   var u8=new Uint8Array(buf),n=u8.length,tail=rcLatin(u8.subarray(Math.max(0,n-600))),sx=/startxref\s+(\d+)\s+%%EOF\s*$/.exec(tail);if(!sx)throw new Error('This template file is not in the expected form.');
   var tr=tail.slice(tail.lastIndexOf('trailer')),size=+(/\/Size\s+(\d+)/.exec(tr)||[])[1],root=(/\/Root\s+(\d+ \d+ R)/.exec(tr)||[])[1],info=/\/Info\s+(\d+ \d+ R)/.exec(tr);
@@ -3496,7 +3400,6 @@ function rcAppend(buf,layers){
   var out=new Uint8Array(len),p0=0;parts.forEach(function(a){out.set(a,p0);p0+=a.length;});return out;}
 async function rcLoad(t){if(!RC_CACHE[t.id]){var r=await fetch(t.file);if(!r.ok)throw new Error('Could not load the template file '+t.file+'.');RC_CACHE[t.id]=await r.arrayBuffer();}return RC_CACHE[t.id];}
 function rcTpl(id){return RC_TPL.filter(function(t){return t.id===id;})[0];}
-/* Grades 9-12 card. d = {hdr:{...}, courses:[{title,code,teacher,rows:[{mark,median,credit,skills:[6],comment,missed,total,late}]}]}  rows are in the Ministry's row order. */
 function rcHsLayers(t,d){
   var out={},P=t.pg.map(function(p){return {w:p[0],h:p[1],ph:p[2],L:[]};}),h0=d.hdr||{},i;
   P.forEach(function(p,pi){if(pi>1)return;var L=p.L,H=p.h;
@@ -3531,9 +3434,6 @@ async function rcOpen(id,o){
   catch(e){R.msg='Could not prepare the report card: '+(e&&e.message||e);}render();}
 state.rc={msg:'',tpl:'',codes:null,semester:'',period:''};state.rcd={};state.rce=null;
 function rcHeld(sid){var d=rcdOf(sid);return rcPick(sid).filter(function(c){var r=d.courses[c.code+'|'+c.date];return r&&r.draft&&r.comment;}).length;}
-/* Comment review queue (1.9.27). Precedent: rcHeld (counts drafts that are held back), rcSaveNext (walk the class list) and rcdPut (the one writer).
-   Invariant: a comment prints only after a teacher releases it, and the queue releases one comment at a time through the same writer, after safety checks. "Draft all" only proposes drafts from ticks already made; it never releases anything.
-   Noise dropped: any network or AI call, bulk release of many comments at once, and putting comment text in the audit log (the log keeps who and what, never the words). */
 state.rq={i:0,msg:'',done:0,key:'',text:null};
 function rcQItems(){var out=[];rcIds().forEach(function(sid){var d=rcdOf(sid);rcPick(sid).forEach(function(c){var k=c.code+'|'+c.date,r=d.courses[k];if(r&&r.draft&&String(r.comment||'').trim())out.push({sid:sid,c:c,k:k,r:r});});});return out;}
 function rcQProblems(sid,text,tid){var p=[],t=String(text||'').trim();
@@ -3579,9 +3479,6 @@ function rcCard(sid){
     rcHeld(sid)?h('div',{class:'note warn',id:'rc-held'},rcHeld(sid)+' comment'+(rcHeld(sid)===1?' is a draft that has':'s are drafts that have')+' not been reviewed, so '+(rcHeld(sid)===1?'it stays':'they stay')+' off the card until you tick Reviewed.'):null,
     h('div',{class:'toolbar'},h('button',{type:'button',class:'btn',id:'rc-open',disabled:st.k!=='ok',onclick:function(){rcOpen(tid,{sid:sid,tpl:tid,semester:R.semester,period:R.period});}},'Open the report card as a PDF')),
     R.msg?h('div',{id:'rc-msg',class:'note',role:'status'},R.msg):null);}
-/* Report card details (1.9.22). Precedent: saveAcad and the marks entry (a per-student doc, written only by roles that may edit academics, logged by reference).
-   Invariant: the card reads only what is stored, so a field left empty prints empty and nothing is invented.
-   Noise dropped: per-term rows (only the Final line is filled), comment bank, bulk class entry. The street address is identity data, so it goes to osrid (Editors only, encrypted), not here. */
 var RC_SKILLS=['Responsibility','Organization','Independent work','Collaboration','Initiative','Self-regulation'];
 function rcdOf(id){var d=(state.rcd||{})[id]||{};return {hr:d.hr||'',courses:d.courses||{}};}
 function rcPick(sid){return acadOf(sid).courses.slice(-9);}
@@ -3597,9 +3494,6 @@ function rcEntryClean(e){var out={hr:String(e.hr||'').trim().slice(0,14),courses
     if(r.comment&&String(r.comment).trim()){c.comment=String(r.comment).trim().slice(0,400);if(r.draft)c.draft=1;}
     if(Object.keys(c).length)out.courses[k]=c;});
   return {data:out,bad:bad};}
-/* Entry speed (1.9.23). Precedent: osrMarks (class-wide entry that writes each student's own record, Enter moves down) and rcEntrySave (one validator, one writer).
-   Invariant: every report card value passes rcEntryClean and is written by rcdPut, so the details card and the class grid can never disagree about the rules.
-   Noise dropped: the marks approval flow, comments in the grid (a comment is per student). */
 function pcFind(){return h('input',{id:'pc-find',type:'search',autocomplete:'off',placeholder:'Type a name or number to find a student','aria-label':'Find a student',
   oninput:function(e){var q=e.target.value.toLowerCase().trim(),so=document.getElementById('pc-stu');if(!so)return;Array.prototype.forEach.call(so.options,function(o){var m=!q||o.text.toLowerCase().indexOf(q)>=0;o.hidden=!m;o.disabled=!m;});},
   onkeydown:function(e){if(e.key!=='Enter')return;e.preventDefault();var so=document.getElementById('pc-stu'),o=so&&Array.prototype.filter.call(so.options,function(x){return !x.disabled;})[0];if(o){state.printSel=o.value;render();var f=document.getElementById('pc-find');if(f)f.focus();}}});}
@@ -3623,9 +3517,6 @@ function rcIds(){return Object.keys(state.osr||{}).sort(function(a,b){return Str
 async function rcSaveNext(sid){var ok=await rcEntrySave(sid);if(!ok)return;var ids=rcIds(),i=ids.indexOf(sid),nx=ids[i+1];
   if(!nx){state.rce.msg='Saved. That was the last student in the list.';render();return;}
   state.printSel=nx;state.rce=null;state.rceNote='Saved '+who(sid)+'. Now showing '+who(nx)+'.';render();}
-/* Local draft engine (1.9.24). Precedent: rcEntryClean (one gate for every report card value) and the 1.9.23 comment counter.
-   Invariant: the engine only proposes text from what the teacher ticked and what is already recorded; any text the engine touched is a draft, a draft is stored with draft:1, and rcHsData prints no draft. Only the teacher ticking Reviewed releases it.
-   Noise dropped: any network or AI call (deferred until secured hosting and the privacy advisor's confirmation), the review queue (next step), and pronoun guessing (the text uses the first name and "their"). */
 var RC_ST=['participates actively in class discussions','completes assignments on time','applies feedback to improve their work','works well with classmates','shows strong problem-solving skills','communicates ideas clearly','shows curiosity and asks thoughtful questions','perseveres with challenging tasks'];
 var RC_NS=['review course material regularly','complete all assignments by the due dates','ask for help when a concept is unclear','practise skills with extra exercises','participate more in class','organize notes and study time','check work carefully before submitting','attend classes regularly'];
 var RC_TYPOS={recieve:'receive',recieved:'received',recieves:'receives',recieving:'receiving',definately:'definitely',seperate:'separate',occured:'occurred',untill:'until',wich:'which',teh:'the',adn:'and',thier:'their',beleive:'believe',accomodate:'accommodate',goverment:'government',tommorow:'tomorrow',begining:'beginning',sucess:'success',neccessary:'necessary',writting:'writing',studing:'studying',improvment:'improvement',progess:'progress',complet:'complete',assigments:'assignments',assignements:'assignments',diffcult:'difficult',understnading:'understanding',consistant:'consistent',effor:'effort',participaton:'participation'};
@@ -3695,7 +3586,6 @@ function rcEntryCard(sid){
     h('div',{class:'toolbar'},h('button',{type:'button',class:'btn',id:'rce-save',disabled:dis,onclick:function(){rcEntrySave(sid);}},'Save report card details'),
       h('button',{type:'button',class:'btn alt',id:'rce-savenext',disabled:dis,onclick:function(){rcSaveNext(sid);}},'Save and next student')),
     E.msg?h('div',{id:'rce-msg',class:'note',role:'status'},E.msg):null);}
-/* Class entry: one course, one row per student. Median, attendance and the six skills; teacher and total classes once for the whole course. */
 state.rg={key:'',rows:{},teacher:'',total:'',msg:''};
 var RG_F=['median','missed','late'];
 function rgKeys(){var m={};Object.keys(state.osr||{}).forEach(function(id){acadOf(id).courses.forEach(function(c){var k=c.code+'|'+c.date;(m[k]=m[k]||{k:k,code:c.code,date:c.date,title:c.title||'',ids:[]}).ids.push(id);});});
@@ -3739,7 +3629,6 @@ function rcGridCard(){
     h('div',{class:'toolbar',style:'margin-top:10px'},h('button',{type:'button',class:'btn',id:'rg-save',disabled:dis,onclick:rgSave},'Save for the whole class')),
     G.msg?h('div',{id:'rg-msg',class:'note',role:'status'},G.msg):null);}
 window.OnRecordCards={build:rcBuild,data:rcHsData,tpls:function(){return RC_TPL.slice();},append:rcAppend,save:rcEntrySave,clean:rcEntryClean,form:function(){return state.rce;},put:rcdPut,rcd:rcdOf,grid:{paste:function(t,r,c){var k=rgKeys().filter(function(x){return x.k===state.rg.key;})[0];var ids=k.ids.slice().sort(function(a,b){return String(who(a)).localeCompare(String(who(b)));});return rgPaste(t,r,c,ids);},state:function(){return state.rg;}}};
-/* Print centre */
 state.pr={copy:'Official copy',mode:'overlay'};state.printSel=null;
 function pcOst(){
   var ids=Object.keys(state.osr||{}).filter(function(i){return acadOf(i).courses.length||true;}).sort(function(a,b){return String(who(a)).localeCompare(String(who(b)));});
@@ -3768,7 +3657,6 @@ function pcOst(){
 }
 
 
-/* Print centre (1.9.19). Precedent: the Templates page (one list, one panel per choice). Invariant: each printable thing keeps its own builder; the centre only chooses which one to show, so nothing that printed before changes. Noise dropped: per-page print buttons scattered under other menus. */
 state.pc={kind:'ost'};
 var PC_KINDS=[
  ['ost','Transcript (OST)','Official, student or unofficial copy on the OST paper'],
@@ -3809,7 +3697,6 @@ function viewPrint(){
   else body=pcOst();
   return h('div',{class:'grid'},h('h2',null,'Print centre'),h('div',{class:'note noprint'},'Every print task is here. Choose what to print, then use the buttons on the page that opens.'),printMenu(),body);
 }
-/* Printing and forms (setup) */
 function ccPrint(b,dis){
   var L=formsDraft();var sel1=state.cc.sel;var c=cal();
   function commit(L2){setFormsDraft(L2);render();}
@@ -3831,7 +3718,6 @@ function ccPrint(b,dis){
   }
   OST_FIELDS.forEach(function(f){var q=L.fields[f[0]];stage.append(chip(f[0],f[1],q.x,q.y,q.on));});
   OST_COLS.forEach(function(k){var q=L.table.cols[k[0]];stage.append(chip('col:'+k[0],'▤ '+k[1],q.x,L.table.y0,q.on));});
-  /* selected panel */
   var panel=h('div',{class:'note'},'Click or drag a label on the page. Arrow keys nudge by 0.5 mm (hold Shift for 5 mm).');
   if(sel1){
     var isCol=sel1.indexOf('col:')===0;var q=isCol?L.table.cols[sel1.slice(4)]:L.fields[sel1];var nm=isCol?'Column: '+OST_COLS.filter(function(k){return k[0]===sel1.slice(4);})[0][1]:OST_FIELDS.filter(function(f){return f[0]===sel1;})[0][1];
@@ -3874,10 +3760,6 @@ function ccPrint(b,dis){
       h('li',null,'The Ministry requires official forms to be used without changes. Confirm with the Private Schools and International Education Unit that a computer-printed OST on your pre-printed paper meets the OST Manual.'))));
 }
 
-/* ---------- Local files module (annual folders, repository, QA filing report) ----------
-   Precedent: Drive module (blueprint -> create folders; status derived from real folder contents).
-   Invariant: the register must be proven against what is actually in the folders; setup is idempotent.
-   Noise dropped: connector calls and Drive ids. Local access uses the browser folder picker (user grants one folder). */
 var FS_ROOTNAME='OnRecord';
 state.fs={handle:null,msg:'',busy:false,scan:null,qa:null,browse:null,open:{},year:'',chk:{}};
 function fsSupported(){return typeof window.showDirectoryPicker==='function';}
@@ -3890,10 +3772,6 @@ async function fsChoose(){
   try{var hd=await window.showDirectoryPicker({mode:'readwrite'});state.fs.handle=hd;state.fs.scan=null;state.vault.msg='Folder chosen: '+hd.name+'. Next, press Preview.';state.fs.msg='';render();}
   catch(e){if(e&&e.name==='AbortError')return;state.vault.msg='This view does not allow folder access. Open OnRecord in its own browser tab (Chrome or Edge).';render();}
 }
-/* ---------- Vault folders and file names (plan v1.0 section 4) ----------
-   Layout: OnRecord-Vault \ YYYY-YYYY \ Grade NN \ Last,First (S-ref) \ files, with no subfolders.
-   Leaving students go to YYYY-YYYY \ Left School \ Graduated | Transferred | Withdrawn.
-   The functions below are plain (record in, text out) so they can be tested without a folder. */
 var VAULT_ROOT='OnRecord-Vault';
 var VAULT_SHARED=['00 Inbox','01 Needs Review','02 Transfers In','03 Templates','04 Reference','05 Retention and Disposal','06 Inspection Packs'];
 var VAULT_DOCS=['Form-1A','Proof-of-Age','Report-Card','Report-Card-T1','Report-Card-T2','Report-Card-T3','OST','Office-Index-Card','Documentation-File','Additional-Information','Admission-Form','Transfer-Request-App-I','Transfer-Request-App-H','Transfer-Consent','Transfer-Notice-App-G','Covering-Letter','Package-List','Email-to-Receiving-School','Email-from-Receiving-School','Mailing-Receipt','Transfer-Out-Receipt','PLAR-Challenge','Name-Change-Verification','Other'];
@@ -3905,7 +3783,6 @@ function vaultGradeDir(g){g=String(g||'').trim();if(!g)return 'Grade unassigned'
 function vaultGradeTag(g){g=String(g||'').trim();return /^\d+$/.test(g)?'G'+('0'+g).slice(-2):'G'+(vaultClean(g).replace(/ /g,'')||'XX');}
 function vaultYearOf(d){var m=/^(\d{4})-(\d{2})/.exec(d||'');if(!m)return null;var y=+m[1];if(+m[2]<8)y--;return y+'-'+(y+1);}
 function vaultLeftKind(r){var x=String((r||{}).retiredReason||'');return /^graduat/i.test(x)?'Graduated':/^transfer/i.test(x)?'Transferred':'Withdrawn';}
-/* the folder a student belongs in, as a list of folder names under the vault root; null when it cannot be worked out */
 function vaultStudentPath(r,idd,ref,curYear){
   var p=vaultPerson(idd);if(!p||!ref||r.status==='Disposed')return null;var dir=p+' ('+ref+')';
   if(r.status==='Retired')return [vaultYearOf(r.retiredDate)||curYear,'Left School',vaultLeftKind(r),dir];
@@ -3917,7 +3794,6 @@ function vaultFileName(o){
   return parts.join('_')+'.'+(String(o.ext||'pdf').replace(/[^A-Za-z0-9]/g,'').toLowerCase()||'pdf');
 }
 var VAULT_RE=/^[^_,\\\/:*?"<>|]+,[^_,\\\/:*?"<>|]+_G[0-9A-Za-z]+(_[A-Z0-9]{5,8})?_[A-Za-z0-9-]+_\d{4}-\d{2}-\d{2}_v\d+\.[a-z0-9]{2,5}$/;
-/* returns {ok, hold, warnings}. hold means the name must not be saved (it looks like it carries an OEN). */
 function vaultCheckName(name,dirLen){
   var w=[],hold=false;name=String(name||'');
   if(/(^|[^0-9])\d{9}([^0-9]|$)/.test(name)||/(^|[^0-9])\d{3}[- .]\d{3}[- .]\d{3}([^0-9]|$)/.test(name)){w.push('This looks like it contains an OEN. An OEN never goes in a file or folder name.');hold=true;}
@@ -3935,9 +3811,7 @@ function vaultPlan(){
 function vaultHandle(){return (window.OnRecordVault&&window.OnRecordVault.fake)||state.fs.handle;}
 async function vaultHas(dir,name){try{await dir.getDirectoryHandle(name);return true;}catch(e){return false;}}
 async function vaultRoot(create){var h0=vaultHandle();if(h0.name===VAULT_ROOT)return h0;return h0.getDirectoryHandle(VAULT_ROOT,{create:!!create});}
-/* walk one path, creating what is missing; returns how many folders were new */
 async function vaultEnsure(root,parts,counter){var d=root;for(var i=0;i<parts.length;i++){if(!(await vaultHas(d,parts[i])))counter.n++;d=await d.getDirectoryHandle(parts[i],{create:true});}return d;}
-/* Finding and moving folders. A student's folder is found by the S-reference at the end of its name, wherever it sits. */
 async function vaultEntries(d){var out=[];try{for await (var e of d.entries())out.push(e);}catch(x){}return out;}
 async function vaultScan(root){
   var found={};var years=await vaultEntries(root);
@@ -3951,7 +3825,6 @@ async function vaultScan(root){
         for(var n=0;n<sts.length;n++){var r2=/\((S-[A-Za-z0-9]+)\)$/.exec(sts[n][0]);if(r2&&sts[n][1].kind==='directory')found[r2[1]]={parts:[yn,sn,sts[n][0]]};}}}}
   return found;
 }
-/* what kind of move is this: leaving, promotion (year or grade), rename (the name part of the folder) */
 function vaultClassify(cur,next){
   var k=[];if(cur.join('/')===next.join('/'))return k;
   var cd=cur[cur.length-1],nd=next[next.length-1];
@@ -3965,7 +3838,6 @@ async function vaultCopyDir(src,dst){var es=await vaultEntries(src);
   for(var i=0;i<es.length;i++){var n=es[i][0],h0=es[i][1];
     if(h0.kind==='directory'){await vaultCopyDir(h0,await dst.getDirectoryHandle(n,{create:true}));}
     else{var f=await h0.getFile(),nh=await dst.getFileHandle(n,{create:true}),w=await nh.createWritable();await w.write(f);await w.close();}}}
-/* move one folder; never overwrites. Uses the browser's own move when it has one, otherwise copy then remove. */
 async function vaultMoveDir(srcParent,srcName,dstParent,dstName){
   if(await vaultHas(dstParent,dstName))throw new Error('A folder named '+dstName+' is already there.');
   var src=await srcParent.getDirectoryHandle(srcName);
@@ -3978,7 +3850,6 @@ async function vaultRenameFiles(dir,oldPerson,newPerson){var n=0,es=await vaultE
     var f=await h0.getFile(),nh=await dir.getFileHandle(nn,{create:true}),w=await nh.createWritable();await w.write(f);await w.close();await dir.removeEntry(nm);n++;}
   return n;}
 async function vaultFileExists(dir,name){try{await dir.getFileHandle(name);return true;}catch(e){return false;}}
-/* works out, for each planned student, whether the folder is in place, missing, or needs to move */
 async function vaultCompare(root){
   var plan=vaultPlan(),found=root?await vaultScan(root):{},rows=[];
   plan.rows.forEach(function(r){var ref=(/\((S-[A-Za-z0-9]+)\)$/.exec(r.path[r.path.length-1])||[])[1];var cur=found[ref];
@@ -4057,10 +3928,6 @@ function vaultCard(){
     h('div',{class:'row'},cinp('vc-name','Paste or type a file name',N.check,'text',function(v){N.check=v;render();},false)),
     chk?(chk.ok?h('div',{id:'vc-out',class:'note good'},'The name follows the pattern.'):h('ul',{id:'vc-out'},chk.warnings.map(function(x){return h('li',{class:chk.hold?'bad':''},x);}))):null);
 }
-/* ---------- Watching the vault (plan section 5) ----------
-   Precedent: vaultScan and vaultCompare (read the real folder, compare it with the register, change nothing).
-   Invariant: a browser is not told when a file changes, so a change is proven by comparing the folder now with a saved picture of it (path, size, fingerprint). Each run saves the new picture, so a change is reported once.
-   Noise dropped: the old annual-folders layout, the QA report, and any idea of fixing things automatically. */
 var VAULT_ISSUED=['Report-Card','Report-Card-T1','Report-Card-T2','Report-Card-T3','OST'];
 var VAULT_DOC_COMP={'Office-Index-Card':'cic','Report-Card':'rc','Report-Card-T1':'rc','Report-Card-T2':'rc','Report-Card-T3':'rc','OST':'ost','Proof-of-Age':'doc','Documentation-File':'doc','Name-Change-Verification':'doc','Additional-Information':'add','PLAR-Challenge':'add','Admission-Form':'reg'};
 state.vw={snap:null,alerts:[],busy:false,msg:'',note:{},last:null};
@@ -4092,7 +3959,6 @@ function vwDirSub(p){return (/^\d{4}-\d{4}$/.test(p[0])&&((/^Grade /.test(p[1])&
 function vwUnderCert(path){try{var w=vwWhere(path.split('/')),id=vwIdOf?vwIdOf(w.ref):'';var r=id&&state.osr[id];if(!r||!(r.destroyed||[]).length)return false;var c=VAULT_DOC_COMP[vwDocOf(path.split('/').pop())]||'';return (r.destroyed||[]).some(function(d){var k=retCls(d.cls);return d.cls==='long'||k.comps.indexOf(c)>=0;});}catch(e){return false;}}
 function vwDocOf(name){var ps=name.replace(/\.[^.]+$/,'').split('_');for(var i=0;i<ps.length;i++)if(VAULT_DOCS.indexOf(ps[i])>=0)return ps[i];return '';}
 function vwIdOf(ref){var ids=Object.keys(state.osr||{});for(var i=0;i<ids.length;i++)if(osrRef(ids[i])===ref)return ids[i];return '';}
-/* what changed, and what is wrong right now. Pure: the folder picture in, a list of events out. */
 function vwDiff(cur,snap){
   var ev=[],old=snap&&snap.files?snap.files:null,curMap={},claimed={},byHash={};
   cur.files.forEach(function(f){curMap[f.path]=f;(byHash[f.h]=byHash[f.h]||[]).push(f.path);});
@@ -4117,7 +3983,6 @@ function vwDiff(cur,snap){
     if(w.zone==='student'&&w.sub)add('subfolder','warn',f.path,'A file is inside a subfolder of a student’s folder: '+f.parts.slice(-3).join(' › ')+'. Student folders have no subfolders.','sub|'+f.path);
     if(w.zone==='outside')add('outside','warn',f.path,'A file is outside any student or shared folder: '+f.path+'. Where does it belong?','out|'+f.path);});
   cur.dirs.forEach(function(p){if(vwDirSub(p)&&p.length>(p[1]==='Left School'?4:3))add('subfolder','warn',p.join('/'),'Someone made a subfolder inside a student’s folder: '+p.slice(-2).join(' › ')+'.','subd|'+p.join('/'));});
-  /* records with no file: filed in OnRecord, but nothing of that kind in the student's folder */
   var have={};cur.files.forEach(function(f){var w=vwWhere(f.parts);if(w.zone!=='student')return;(have[w.ref]=have[w.ref]||{});have[w.ref]._f=1;var k=VAULT_DOC_COMP[vwDocOf(f.name)];if(k)have[w.ref][k]=1;});
   Object.keys(state.osr||{}).forEach(function(id){var ref=osrRef(id);if(!have[ref])return;var r=state.osr[id];if(['Retired','Disposed'].indexOf(r.status||'')>=0)return;
     OSR_COMPS.forEach(function(c){var x=comp(r,c[0]);if((x.digital==='Filed'||x.digital==='Verified')&&!have[ref][c[0]]&&Object.keys(VAULT_DOC_COMP).some(function(d){return VAULT_DOC_COMP[d]===c[0];}))
@@ -4131,7 +3996,6 @@ async function vaultWatchRun(){
     var evs=vwDiff(cur,first?null:snap),known={};W.alerts.forEach(function(a){known[a.key]=1;});
     var by=(state.role||'')+(state.uid?' '+state.uid:''),now=isoNow(),n=0;
     var fresh=evs.filter(function(e){if(known[e.key])return false;known[e.key]=1;return true;}).map(function(e){n++;e.id='a'+Date.now().toString(36)+n+Math.random().toString(36).slice(2,5);e.at=now;e.by=by;return e;});
-    /* a file added by hand puts that kind of document In review until a person confirms it */
     var patch={};fresh.forEach(function(e){if(e.kind!=='add'||!e.comp||!e.ref)return;var id=vwIdOf(e.ref);if(!id)return;var r=rec(id),x=comp(r,e.comp);
       if(x.digital==='Missing'){patch[id]=patch[id]||Object.assign({},r.comps||{});patch[id][e.comp]=Object.assign({},patch[id][e.comp]||{},comp(r,e.comp),{digital:'In review'});e.inReview=true;}});
     var pids=Object.keys(patch);for(var i=0;i<pids.length;i++)await setOsr(pids[i],{comps:patch[pids[i]]},'Folder check: a file added by hand is waiting for confirmation');
@@ -4147,7 +4011,6 @@ async function vaultWatchRun(){
   catch(e){W.msg='Could not check the vault: '+(e&&e.message||e);}
   W.busy=false;render();
 }
-/* ---------- Plain help for every folder alert: one short line on what to do, and an example note the user can use or change ---------- */
 var VW_HELP={
   add:{todo:'Put it in the Inbox and file it from there. That sets the student, the document and the name for you.',eg:'Moved to the Inbox and filed.',inbox:true},
   pattern:{todo:'Rename it like Smith,Amina_G11_Report-Card_2026-06-30_v1.pdf. Or put it in the Inbox and file it from there.',eg:'Moved to the Inbox and filed.',inbox:true},
@@ -4161,7 +4024,6 @@ var VW_HELP={
   nofile:{todo:'Find the file and put it in the student folder, or change the status in the OSR register.',eg:'Found the file and put it in the folder.'}
 };
 function vwHelp(a){return VW_HELP[a.kind]||null;}
-/* move one file inside the vault and keep the saved folder picture in step, so the move is not reported as a hand change */
 async function vwMoveTo(path,destParts){
   var root=await vaultRoot(false),parts=path.split('/'),nm0=parts.pop(),d=root,i;
   for(i=0;i<parts.length;i++)d=await d.getDirectoryHandle(parts[i]);
@@ -4188,7 +4050,6 @@ async function vaultAlertResolve(id,confirm){
 }
 function vwOpen(){return (state.vw.alerts||[]).filter(function(a){return !a.resolved;});}
 function vwNameFor(a){var id=a.ref?vwIdOf(a.ref):'';return id?who(id):(a.ref||'');}
-/* group the open alerts by student, the most serious group first; alerts with no student come last */
 function vwGroups(list){var o={urgent:0,warn:1,info:2},g={};list.forEach(function(a){var k=a.ref?vwNameFor(a):'';(g[k]=g[k]||{name:k,items:[]}).items.push(a);});
   var out=Object.keys(g).map(function(k){var x=g[k];x.items.sort(function(a,b){return o[a.level]-o[b.level]||(a.at<b.at?1:-1);});x.top=o[x.items[0].level];return x;});
   return out.sort(function(a,b){return (a.name===''?1:0)-(b.name===''?1:0)||a.top-b.top||(a.name<b.name?-1:1);});}
@@ -4218,10 +4079,6 @@ function vaultWatchCard(){
           h('button',{type:'button',class:'btn alt small','data-act':'resolve',disabled:!ok,onclick:function(){vaultAlertResolve(a.id,false);}},'Resolve')));})));})):h('div',{class:'note'},W.snap?'No open alerts.':'')
   );
 }
-/* ---------- The OSR log report (plan section 10) ----------
-   Precedent: vaultWatchRun (read OnRecord's records, write one thing into the vault, change nothing else).
-   Invariant: the report is only a snapshot of what OnRecord already holds, rebuilt whole each time, so it can never disagree with the screens for longer than one rebuild.
-   Noise dropped: spreadsheet libraries (a workbook is a zip of small XML files, written here directly), and any edit made inside Excel (overwritten on purpose). */
 var LR_NAME='OSR-Log-Report.xlsx';
 state.lr={msg:'',busy:false,sig:'',last:null,auto:true};
 var LR_CRC=(function(){var t=[],c,n,k;for(n=0;n<256;n++){c=n;for(k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0;}return t;})();
@@ -4240,13 +4097,8 @@ function lrZip(files){
   var out=new Uint8Array(tot),p=0;all.forEach(function(a){out.set(a,p);p+=a.length;});return out;
 }
 function lrX(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,'');}
-/* the report never carries an OEN: anything shaped like one is removed from every cell */
 function lrClean(v){return String(v).replace(/(^|[^0-9])(\d{9}|\d{3}[- .]\d{3}[- .]\d{3})(?![0-9])/g,'$1[number removed]');}
 function lrCol(n){var s='';n++;while(n>0){var m=(n-1)%26;s=String.fromCharCode(65+m)+s;n=Math.floor((n-1)/26);}return s;}
-/* ---------- OSR log report workbook (Start here, How to use, Dashboard, then the data sheets) ----------
-   Precedent: the existing lrSheetXml and lrWorkbook (hand-written xlsx, so the app stays one file with no library) and the template record's "hash only" rule.
-   Invariant: the data sheets stay plain tables with the headings in row 1, so filters and other tools keep working; everything for people (guide, colours, print layout) sits in the front sheets and the page setup.
-   Noise dropped: the old single-style writer, and any attempt to treat sheet protection as security. It stops accidents. The real protection is where the file is kept. */
 var LR_PW_DEFAULT='A20D';
 state.lrpw='';
 
@@ -4298,7 +4150,6 @@ function lrWorkbook(sheets,ctx){
 }
 function lrCtx(){var sc=school(),b=brand();return {name:sc.name||'Your school',year:sc.year||acYear(),primary:b.primary,accent:b.accent,pwHash:state.lrpw||LR_PW_DEFAULT};}
 function lrLines(text,chars){return Math.max(1,Math.ceil(String(text).length/chars));}
-/* a small builder for the free-layout sheets: each line is merged across the sheet width and given a height that fits its text */
 function lrFree(name,title,cols,opts){
   var o={name:name,title:title,kind:'free',cols:cols,rows:[],merges:[],heights:{},links:[],tab:(opts&&opts.tab)||'',portrait:!!(opts&&opts.portrait),onePage:!!(opts&&opts.onePage)},w=cols.reduce(function(a,b){return a+b;},0),last=lrCol(cols.length-1);
   function row(cells,h){o.rows.push(cells);if(h)o.heights[o.rows.length]=h;return o.rows.length;}
@@ -4335,7 +4186,6 @@ function lrTiles(m){
 function lrFront(data,ctx){
   var sc=school(),m=lrMetrics(data,ctx),T=lrTiles(m),when=new Date().toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric'}),addr=[sc.address,sc.city,sc.province,sc.postal].filter(Boolean).join(', ');
   var who=[sc.bsid?'BSID '+sc.bsid:'',sc.principal?'Principal: '+sc.principal:'',sc.registrar?'Registrar: '+sc.registrar:''].filter(Boolean).join(' · ');
-  /* Start here */
   var S=lrFree('Start here','Start here',[26,74],{tab:ctx.primary,portrait:true,onePage:true});
   S.line(ctx.name,LR_ST.title);S.line('OSR log report · made by OnRecord on '+when,LR_ST.sub);if(addr||who)S.line([addr,who].filter(Boolean).join('  ·  '),LR_ST.sub);S.gap();
   S.line('What this is',LR_ST.sect);
@@ -4349,7 +4199,6 @@ function lrFront(data,ctx){
   S.line('Good to know',LR_ST.sect);
   S.line('Do not type in this file. OnRecord writes it again each time you press Update. Keep your notes in OnRecord.',LR_ST.body);
   S.line('The sheets are protected so nothing is changed by accident. The password is in How to use. Keep this file only where authorized staff can open it.',LR_ST.body);
-  /* How to use */
   var H=lrFree('How to use','How to use',[8,92],{tab:ctx.primary,portrait:true});
   H.line('How to use this report',LR_ST.title);H.line('Short steps. Nothing here needs special skills.',LR_ST.sub);H.gap();
   H.row([{v:'Step',s:LR_ST.head},{v:'What to do',s:LR_ST.head}],20);
@@ -4367,7 +4216,6 @@ function lrFront(data,ctx){
   H.row([{v:'',s:LR_ST.head},{v:'Rule used on the Dashboard',s:LR_ST.head}],20);
   [['Green','Nothing to do. For OSRs complete: 95% or more.'],['Amber','Look at it soon. Open exceptions 1 to 5. Paper tasks 1 to 10. OSRs complete 80% to 94%. Anything waiting for approval.'],['Red','Act now. Open exceptions 6 or more. Paper tasks 11 or more. An urgent folder alert. A paper folder overdue. Transcript layout not approved. Vault not checked for a week.']]
     .forEach(function(x,i){H.row([{v:x[0],s:LR_ST.cell},{v:x[1],s:LR_ST.cell}],15*lrLines(x[1],92)+4);});
-  /* Dashboard */
   var D=lrFree('Dashboard','Dashboard for the principal',[16,16,16,16,16,16,16,16],{tab:ctx.accent,portrait:true,onePage:true});
   D.line(ctx.name,LR_ST.title);D.line('OSR dashboard · '+(ctx.year||'')+' · prepared '+when,LR_ST.sub);if(addr||who)D.line([addr,who].filter(Boolean).join('  ·  '),LR_ST.sub);D.gap();
   D.line('Status at a glance',LR_ST.sect);
@@ -4466,10 +4314,6 @@ function logReportCard(){
     h('div',{class:'note'},'The report starts with the password OnScholars. It stops accidents. It is not strong security, so keep the file only where authorized staff can open it. A new password applies the next time the report is written. OnRecord keeps only a scrambled form of it, never the password.'));
 }
 setInterval(function(){try{if(state.lr.auto&&(state.fs.handle||vaultHandle())&&state.db&&canSeeId()&&canEditOsr())logReportWrite('auto');}catch(e){}},60000);
-/* ---------- Cover sheets and the Inbox (plan sections 8B and 8C) ----------
-   Precedent: vaultWatchRun and vaultMove (read the real folder, work out what is wrong, and let a person press the button).
-   Invariant: a suggestion is only a pre-filled form. Nothing is filed, named or marked until a person presses Confirm, so a wrong reading costs one click, never a wrong record.
-   Noise dropped: reading the contents of a page. That belongs to the school server; here a reader is a plug-in (window.OnRecordReader) and the built-in reader looks only at the file name. */
 function qrMake(text){
   var raw=unescape(encodeURIComponent(String(text))),data=[],i;for(i=0;i<raw.length;i++)data.push(raw.charCodeAt(i));
   var T=[null,{n:19,e:7},{n:34,e:10},{n:55,e:15},{n:80,e:20}],v=1;while(v<=4&&data.length>T[v].n-2)v++;if(v>4)return null;
@@ -4519,15 +4363,12 @@ function coverSheetCard(){
       h('button',{type:'button',id:'cs-print',class:'btn alt',disabled:!canPrint(),onclick:function(){document.documentElement.classList.add('cs');printNow();setTimeout(function(){document.documentElement.classList.remove('cs');},500);}},'Print the cover sheet')):h('div',{class:'note'},'Names appear here for roles that may see them.'),
     sheet);
 }
-/* ---- the Inbox ---- */
 var IB_IN='00 Inbox',IB_HOLD='01 Needs Review';
-/* the course code only makes sense for a document about one course; for the others it is hidden and left out of the file name. Change this list to change the rule. */
 var IB_COURSE_DOCS=['PLAR-Challenge','Additional-Information','Other'];
 function ibNeedsCourse(doc){return IB_COURSE_DOCS.indexOf(doc)>=0;}
 var IB_SYN=[['report card','Report-Card'],['transcript','OST'],['ost','OST'],['proof of age','Proof-of-Age'],['index card','Office-Index-Card'],['admission','Admission-Form'],['registration','Admission-Form'],['plar','PLAR-Challenge'],['name change','Name-Change-Verification'],['consent','Transfer-Consent'],['form 1a','Form-1A']];
 state.ib={rows:null,busy:false,msg:'',ed:{},shelf:null,pv:null};
 function ibFold(s){var x=String(s||'');try{x=x.normalize('NFD').replace(/[̀-ͯ]/g,'');}catch(e){}return x.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
-/* the built-in reader: file name only. Returns what it can see and how sure it is. */
 function ibReadName(name,lastMod){
   var out={source:'file name',ref:'',id:'',doc:'',date:'',course:'',grade:'',note:''},base=name.replace(/\.[^.]+$/,''),f=ibFold(base),ids=Object.keys(state.osr||{}),hit=[];
   var rm=/S-[A-Za-z0-9]{5}/.exec(base);if(rm){var id=vwIdOf(rm[0]);if(id){out.id=id;out.ref=rm[0];out.note='reference in the file name';}}
@@ -4570,7 +4411,6 @@ async function ibUpload(files){
   catch(e){I.msg='Could not upload: '+(e&&e.message||e);I.busy=false;render();return;}
   I.busy=false;await ibLoad();I.msg=n+' file'+(n===1?'':'s')+' uploaded. '+I.msg;render();
 }
-/* the check keeps a saved picture of the folder; our own filing must not look like a hand change */
 async function vwSnapSet(path,h0,size){var W=state.vw;if(!W.snap||!W.snap.files)return;W.snap.files[path]={h:h0,s:size||0};try{await state.db.doc('vault/snapshot').set(W.snap);}catch(e){}}
 async function vwSnapDel(path){var W=state.vw;if(!W.snap||!W.snap.files||!W.snap.files[path])return;delete W.snap.files[path];try{await state.db.doc('vault/snapshot').set(W.snap);}catch(e){}}
 function ibPlan(row){
@@ -4598,10 +4438,6 @@ async function ibConfirm(row){
   catch(e){I.msg='Could not file it: '+(e&&e.message||e);}
   I.busy=false;render();
 }
-/* ---------- Look at a file before deciding, and scan with a phone or tablet camera ----------
-   Precedent: ibUpload (files are written into 00 Inbox and nothing is filed until a person confirms) and the PDF writer in the cover sheets (hand-written, no library).
-   Invariant: opening a file only reads it. A scan is just a new file in the Inbox, so it follows the same Confirm step as every other file.
-   Noise dropped: scanner drivers and the camera stream. Browsers cannot talk to a desk scanner, and the page does not need camera permission when the phone or tablet camera app does the shooting. */
 async function vwFileAt(path){var root=await vaultRoot(false),parts=path.split('/'),nm=parts.pop(),d=root;for(var i=0;i<parts.length;i++)d=await d.getDirectoryHandle(parts[i]);return await (await d.getFileHandle(nm)).getFile();}
 function ibClosePv(){var I=state.ib;if(I.pv&&I.pv.url)try{URL.revokeObjectURL(I.pv.url);}catch(e){}I.pv=null;render();}
 async function ibOpen(path){
@@ -4615,14 +4451,12 @@ async function ibOpen(path){
   render();
 }
 function ibOpenBtn(path){return h('button',{type:'button',class:'btn alt small','data-act':'open',title:'Look at the file before you decide. Nothing is changed.',onclick:function(){ibOpen(path);}},'Open');}
-/* camera or picture to JPEG bytes (long side at most 2000 px) */
 async function ibJpeg(file){
   var bmp;try{bmp=await createImageBitmap(file);}catch(e0){bmp=await new Promise(function(ok,no){var u=URL.createObjectURL(file),im=new Image();im.onload=function(){URL.revokeObjectURL(u);ok(im);};im.onerror=function(){URL.revokeObjectURL(u);no(new Error('This picture type cannot be read ('+(file.name||'file')+'). Use a JPG or PNG.'));};im.src=u;});bmp.width=bmp.naturalWidth;bmp.height=bmp.naturalHeight;}
   var sc=Math.min(1,2000/Math.max(bmp.width,bmp.height)),w=Math.max(1,Math.round(bmp.width*sc)),hh=Math.max(1,Math.round(bmp.height*sc)),c=document.createElement('canvas');c.width=w;c.height=hh;
   var cx=c.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,w,hh);cx.drawImage(bmp,0,0,w,hh);
   var blob=await new Promise(function(ok){c.toBlob(ok,'image/jpeg',0.82);});return {w:w,h:hh,bytes:new Uint8Array(await blob.arrayBuffer())};
 }
-/* one PDF from several page pictures: each page is a JPEG scaled to fit a Letter page */
 function ibPdf(pages){
   var enc=new TextEncoder(),parts=[],len=0,offs=[];function put(x){var b=typeof x==='string'?enc.encode(x):x;parts.push(b);len+=b.length;}
   function obj(n,body){offs[n]=len;put(n+' 0 obj\n');put(body);put('\nendobj\n');}
@@ -4659,7 +4493,6 @@ async function ibHold(row){
   catch(e){I.msg='Could not move it: '+(e&&e.message||e);}
   await ibShelfLoad();I.busy=false;render();
 }
-/* the shelf: files set aside for review stay visible, so nobody thinks they were deleted */
 async function ibShelfLoad(){
   var I=state.ib;I.shelf=[];
   try{var root=await vaultRoot(false),d=await root.getDirectoryHandle(IB_HOLD),es=await vaultEntries(d);es.forEach(function(e){if(e[1].kind==='file'&&!vwSkip(e[0]))I.shelf.push(e[0]);});I.shelf.sort();}catch(e){}
@@ -4695,10 +4528,6 @@ function inboxCard(){
     h('div',{id:'ib-shelf'},h('h4',{style:'margin:12px 0 4px'},'Waiting for review'+(I.shelf&&I.shelf.length?' ('+I.shelf.length+')':'')),
       I.shelf&&I.shelf.length?h('ul',{style:'list-style:none;padding:0;display:grid;gap:6px'},I.shelf.map(function(n){return h('li',{'data-shelf':n,style:'display:flex;gap:8px;align-items:center;flex-wrap:wrap'},h('span',null,n),ibOpenBtn(IB_HOLD+'/'+n),h('button',{type:'button',class:'btn alt small','data-act':'putback',disabled:I.busy||!canEditOsr(),onclick:function(){ibPutBack(n);}},'Put back in Inbox'));})):h('div',{class:'note'},I.shelf?'Nothing is waiting. Files you set aside show here. They are never deleted.':'Press Read the Inbox to see what is waiting.')));
 }
-/* ---------- Transfers In: a whole OSR received from another school (plan procedure D, file level) ----------
-   Precedent: the Inbox (ibLoad, ibPlan, ibConfirm: suggestions, a person confirms, nothing is filed on its own, our own filing is written into the saved folder picture).
-   Invariant: a received file is filed only after a person has confirmed whose OSR it is, and a restricted document is never copied into the vault. Both rules protect people, so they hold even when the suggestion looks certain.
-   Noise dropped: the Inbox's single-file rows, its scan-or-file arrival default and its Needs review shelf, and reading inside a PDF (page splitting is left to the school-server reader). */
 var TI_DIR='02 Transfers In';
 var TI_RESTRICTED=[['iep','IEP'],['iprc','IPRC'],['assessment','Assessment'],['psycho','Assessment'],['medical','Health'],['health','Health'],['violent incident','Violent Incident Form'],['special education','Special education']];
 state.ti={rows:null,busy:false,msg:'',ed:{},bd:{},missing:null};
@@ -4777,10 +4606,6 @@ function transfersInCard(){
               h('td',null,E.restricted?'Not filed':P.hold?h('span',{class:'bad'},'The file name looks like it holds an OEN. Rename it first.'):(P.name?h('code',{class:'mono'},P.name):'Choose the student')));})))),
         h('div',{class:'toolbar'},h('button',{type:'button',id:'ti-go-'+b.key,class:'btn',disabled:T.busy||!B.who||!B.idok,onclick:function(){tiConfirm(b);}},'Confirm and file')));}));
 }
-/* ---------- The paper side (plan sections 5, 8K and 11) ----------
-   Precedent: the Transfer screen (a record on osr/<id>, a plain next-step function, and a page that walks one thing at a time) and the vault watch (a saved result, checked against the register by a person).
-   Invariant: a paper folder is in exactly one place at a time, so its place must be written down whenever it moves: where it lives (cabinet and position) and, while it is out, who has it and until when. Checks (monthly spot-check, yearly stock-take) compare that written place with the real cabinet and keep the result.
-   Noise dropped: reading a QR code with a camera (a scanner that types the code works as is, and a reference can be typed), and any automatic fix of a missing folder. */
 state.pp={cur:'',scan:'',loc:null,co:{who:'',reason:'',due:''},label:'',sc:null,st:null,msg:'',spot:[],stock:[]};
 function ppLoc(r){var l=r.paperLoc||{};return {cab:l.cab||'',pos:l.pos||''};}
 function ppLocText(r){var l=ppLoc(r);return l.cab||l.pos?(l.cab+(l.cab&&l.pos?' · ':'')+l.pos):'Not recorded';}
@@ -4806,7 +4631,6 @@ function ppReturn(id){
   var lg=(r.coLog||[]).concat([{who:co.who,reason:co.reason,out:co.out,due:co.due,back:todayStr(),by:state.role||''}]).slice(-10);
   return setOsr(id,{checkout:null,comps:cs,coLog:lg},'Paper folder returned by '+co.who);
 }
-/* the weekly paper task list: everything about paper that someone has to do */
 function ppTasks(){
   var out=[];Object.keys(state.osr||{}).forEach(function(id){var r=state.osr[id];if((r.status||'')==='Disposed')return;
     if(ppOverdue(r))out.push({id:id,sev:3,text:'Overdue: folder with '+r.checkout.who+', due '+r.checkout.due});
@@ -4902,10 +4726,6 @@ function osrPaper(){
           h('label',{for:'pp-st-extra'},'Other folders found here (references, separated by spaces)',h('input',{id:'pp-st-extra',type:'text',value:P.st.extra||'',onchange:function(e){P.st.extra=e.target.value;}})),
           h('div',{class:'toolbar'},h('button',{type:'button',id:'pp-st-save',class:'btn',disabled:dis,onclick:ppStockSave},'Save the stock-take'),h('button',{type:'button',class:'btn alt',onclick:function(){P.st=null;render();}},'Cancel')))));
 }
-/* ---------- Retention and disposal (plan sections 5, 8H, 11 and 12) ----------
-   Precedent: the paper spot-check and stock-take (a saved list of results in its own record) plus the old two-person disposal gate.
-   Invariant: nothing is destroyed because a date passed. A record class is destroyed only when its clock has run out, nothing blocks it, a registrar has proposed it, two other people (one the principal) have approved that exact list, and the destruction is recorded on a certificate. Anything less leaves the record where it is.
-   Noise dropped: the old one-button "Mark disposed", the single 5-year clock for the whole folder, and any automatic deletion of files. OnRecord never deletes a file or a folder itself. */
 var RET_CLASSES=[
   {k:'short',label:'Report cards, documentation file and additional information',comps:['rc','doc','add'],years:function(){return Number(school().behaviour.retentionOsr)||5;}},
   {k:'long',label:'The folder: registration, special education, Office Index Card and Ontario Student Transcript',comps:['reg','sped','cic','ost'],years:function(){return Number(school().behaviour.retentionOst)||55;}}];
@@ -5017,10 +4837,6 @@ function osrRetention(){
         h('div',null,h('button',{type:'button',id:'ret-hold-go',class:'btn alt',disabled:dis,onclick:function(){var id=ppFromScan(R.holdRef);if(!id){toast('No student has that reference.');return;}retHold(id,R.hold).then(function(){R.hold='';R.holdRef='';render();});}},'Place a hold'))),
       held.map(function(i){return h('div',{class:'meta','data-hold':osrRef(i)},osrRef(i)+': '+state.osr[i].retHold.reason+' ',h('button',{type:'button',class:'btn alt small',disabled:dis,onclick:function(){retRelease(i);}},'Release'));})));
 }
-/* ---------- Template library and issued documents (plan sections 5, 13 and 14 step 9, first part) ----------
-   Precedent: the retention batches (a saved record, a principal's approval, history kept) and the guidance catalogue (versions that are signed, never silently replaced).
-   Invariant: a document leaves OnRecord only from a template that the principal approved, in the exact form that was approved. Whatever is issued records that template's version, and a changed layout stops issuing until it is approved again. Old versions stay in the history, so an old document can always show which version made it.
-   Noise dropped: generating report cards and the paper forms (they wait for the Ministry confirmations in plan section 13), and any automatic download of a template. */
 var TPL_SEED=[
   {id:'ost',name:'Ontario Student Transcript, printed on the official OST stock',use:'Production',review:'Layout checked by a test print on the school stock',live:true},
   {id:'app-a',name:'Appendix A, Form 1A OSR folder',use:'Production (folder)',review:'Review needed: confirm current printed stock source'},
@@ -5070,10 +4886,6 @@ async function tplWithdraw(id,note,actor){
   lib[id]=Object.assign({},r,{state:'Withdrawn',hist:hist.slice(-20),withdrawn:{at:isoNow(),by:actor.role,note:String(note||'').trim()}});
   try{await tplSave(lib);logAudit('osr','template','Template withdrawn: '+id);}catch(e){toast(errText(e));return false;}render();return true;}
 function tplIssued(){var out=[];Object.keys(state.acad||{}).forEach(function(id){((state.acad[id]||{}).issued||[]).forEach(function(i){out.push({id:id,at:i.at,copy:i.copy||'',pages:i.pages||'',tpl:i.tpl||null});});});return out.sort(function(a,b){return a.at<b.at?1:-1;});}
-/* A template that is a Ministry PDF can be looked at before it is approved, and a replacement file can be compared with the one OnRecord holds.
-   Precedent: the OST layout hash (tplHash) that makes a changed layout stop issuing until re-approved.
-   Invariant: approval records the SHA-256 of the exact file, so a changed file shows as "changed since approval".
-   Noise dropped: page-by-page image comparison; the browser's own PDF viewer does that when both files are opened side by side. */
 function tplPdf(id){return RC_TPL.concat(VIEWF).filter(function(x){return x.id===id;})[0]||null;}
 function tplRef(id){return tplPdf(id)||OSTREF[id]||null;}
 function tplAll(){return RC_TPL.concat(VIEWF);}
@@ -5113,10 +4925,6 @@ function osrTemplates(){
       iss.length?h('div',{class:'table-wrap'},h('table',null,h('thead',null,h('tr',null,['Student','When','Copy','Template version'].map(function(x){return h('th',null,x);}))),
         h('tbody',null,iss.slice(0,40).map(function(i){return h('tr',null,h('td',null,retWho(i.id)),h('td',null,fmtTime(i.at)),h('td',null,i.copy),h('td',null,i.tpl?('v'+i.tpl.v+' ('+i.tpl.hash+')'):'Before template tracking'));})))):h('div',{class:'note'},'Nothing has been issued yet.')));
 }
-/* ---------- Pilot readiness (plan step 11 gate) ----------
-   Precedent: the template approval record (tpl*): a small shared doc, Principal-gated, every change logged by reference.
-   Invariant: a sign-off only counts if every check passed at that moment, and the record says who and when.
-   Noise dropped: template versions and hashes; this holds no student data at all. */
 var PL_MANUAL=[
   ['access','Access','Each person has their own account with the lowest role they need. Leavers are removed. Only SYSTEM and Administrators can open the data folder.'],
   ['crypt','Disk encryption','The server and both backup drives are encrypted (BitLocker), and the recovery keys are kept by the school, not on the server.'],
@@ -5197,7 +5005,6 @@ function viewFiles(){
   return h('div',{class:'grid'},h('h2',null,navActive()&&navActive().it.k==='scans'?'Scanned documents':'Digital files and vault'),vaultCard(),coverSheetCard(),inboxCard(),transfersInCard(),vaultWatchCard(),logReportCard());
 }
 
-/* ---------- Boot ---------- */
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&state.lsPop){state.lsPop=null;render();return;}if(e.key==='Escape'&&state.open){state.open=null;render();}});
 function routeFromHash(){var t=(location.hash||'').replace('#','');if(TABS.some(function(x){return x[0]===t;}))state.tab=t;}
 window.addEventListener('scroll',function(){var b=document.querySelector('.to-top');if(b)b.hidden=window.scrollY<=400;},{passive:true});
