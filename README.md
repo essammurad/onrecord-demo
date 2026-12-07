@@ -1,33 +1,14 @@
-# OnRecord demo
+# OnRecord by OnScholars
 
-Public demo of **OnRecord by OnScholars**, the OSR and compliance registry for Ontario private and online schools.
-Version 1.9.26. Made-up school and students only. No real data.
+*Records that protect every student's story.*
 
-## Try it
-Open the site and tap **Open the demo**, then **Start the demo**. Works on iPhone, iPad and computers (Safari, Chrome, Edge).
+OnRecord helps Ontario private and online schools keep each student's record complete, safe and ready, so teachers and leaders can give their best time to the students themselves.
 
-## Manuals
-| Manual | What it covers |
-|---|---|
-| [Quick start](docs/quick-start.md) | Two minutes on iPhone or iPad, add to home screen |
-| [User guide](docs/user-guide.md) | Menu, roles, everyday jobs |
-| [Test checklist](docs/test-checklist.md) | Ten checks in ten minutes |
-| [Privacy and data](docs/privacy-and-data.md) | Where data goes, what not to enter |
-| [What is new](docs/whats-new.md) | Recent changes |
-| [Host on GitHub Pages](docs/hosting-github-pages.md) | Free public hosting |
-| [Host on Hostinger](docs/hosting-hostinger.md) | Your own domain and headers |
+**Try the demo:** open the site and tap **Try the demo**. It uses a made-up school. No sign-up, nothing is sent anywhere.
 
-## What is in this repository
-| Path | What it is |
-|---|---|
-| `index.html` | Home page |
-| `app/` | The demo app (static files, no server needed) |
-| `docs/` | Manuals as web pages and Markdown |
-| `.htaccess`, `app/.htaccess` | Security settings for Apache or LiteSpeed hosts such as Hostinger |
-| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
+## Our mission
+At OnScholars we believe education nurtures the whole child: mind, character and Iman. A student's record is a trust (amanah). We help schools keep it with honesty, care and excellence.
 
-## Privacy
-Changes are stored only in your own browser. Nothing is sent to a server. Do not enter real student information.
+*Imagine, Inspire, Soar Beyond*
 
-## Licence
-(c) OnScholars Ltd., Mississauga, Ontario. All rights reserved. For evaluation only.
+(c) OnScholars Ltd., Mississauga, Ontario. All rights reserved.
